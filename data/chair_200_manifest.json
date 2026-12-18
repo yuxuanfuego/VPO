@@ -1,0 +1,2402 @@
+[
+  {
+    "parquet_row": 2619,
+    "file_name": "COCO_val2014_000000496383.jpg",
+    "id": 318657,
+    "captions": [
+      "A man and woman sitting on a wooden bench together.",
+      "A man and a woman with hand bags sitting on a bench.",
+      "A man and a woman sitting side by side on bench on the street.",
+      "A couple sits on a bench in front of a store.",
+      "Woman and a man sitting on a bench in front of a group park."
+    ]
+  },
+  {
+    "parquet_row": 456,
+    "file_name": "COCO_val2014_000000315173.jpg",
+    "id": 46154,
+    "captions": [
+      "A group of people riding on the back of a tour bus",
+      "A large double decker yellow bus with people all over it.",
+      "A bunch of people standing outside a colorful bus during the day.",
+      "A double decked bus holding a group of people.",
+      "Yellow school bus designed to allow people to sit above and on it. "
+    ]
+  },
+  {
+    "parquet_row": 102,
+    "file_name": "COCO_val2014_000000289393.jpg",
+    "id": 8242,
+    "captions": [
+      "Set of toy animals sitting in front of a red wooden wagon.",
+      "Several toy animals - a bull, giraffe, deer and parakeet.",
+      "Some toy animals on the ground near a picture",
+      "Children's toy animals are strewn across a floor.",
+      "A display of vintage animal toys on the floor."
+    ]
+  },
+  {
+    "parquet_row": 3037,
+    "file_name": "COCO_val2014_000000455229.jpg",
+    "id": 374591,
+    "captions": [
+      "A giraffe stands next to a pole in a habitat.",
+      "A giraffe and a zebra in a zoo enclosure",
+      "A giraffe standing next to a zebra eating food. ",
+      "View of someone's cap at the bottom and a giraffe and zebra in the back",
+      "A giraffe in a sandy area next to trees and a rock wall."
+    ]
+  },
+  {
+    "parquet_row": 1126,
+    "file_name": "COCO_val2014_000000431236.jpg",
+    "id": 119568,
+    "captions": [
+      "A kitchen with a washer and a stove top oven.",
+      "A room is shown with a washer and oven.",
+      "A kitchen with a white stove and washing machine",
+      "An oven, and clothes washer are in a small kitchen.",
+      "a kitchen with a stove a dih washer and a mcirowave"
+    ]
+  },
+  {
+    "parquet_row": 1003,
+    "file_name": "COCO_val2014_000000111099.jpg",
+    "id": 106684,
+    "captions": [
+      "People standing and sitting around at a pier",
+      "People are walking and sitting near a body of water. ",
+      "A city pier with benches to enjoy the view",
+      "People sitting on benches and walking along a water front.",
+      "A group of people hanging out next to the ocean."
+    ]
+  },
+  {
+    "parquet_row": 914,
+    "file_name": "COCO_val2014_000000512334.jpg",
+    "id": 98022,
+    "captions": [
+      "An airplane sitting in front of a group of people.",
+      "a white jet and some people are walking around it ",
+      "A plane on the runway with several people around it.",
+      "Airplane at airport terminal getting ready to arrive or depart.",
+      "The airplane is at the gate at an airport."
+    ]
+  },
+  {
+    "parquet_row": 571,
+    "file_name": "COCO_val2014_000000086220.jpg",
+    "id": 59845,
+    "captions": [
+      "A car and a public transit vehicle on a road.",
+      "a car in front of a train on train tracks",
+      "A tram and a car make their way through town.",
+      "A silver car in the street next to a metal railing.",
+      "A white car and a white bus parked parallel from one another. "
+    ]
+  },
+  {
+    "parquet_row": 3016,
+    "file_name": "COCO_val2014_000000388829.jpg",
+    "id": 372565,
+    "captions": [
+      "Woman and her dog tends to the herd of sheep",
+      "A person in brown shirt standing next to a dog and sheep.",
+      "A person sitting with a dog and some sheep.",
+      "A person with a dog petting some sheep",
+      "A woman that is sitting in the grass with animals."
+    ]
+  },
+  {
+    "parquet_row": 419,
+    "file_name": "COCO_val2014_000000173008.jpg",
+    "id": 42644,
+    "captions": [
+      "A man in a tropical print shirt with glasses and long hair is eating a banana.",
+      "A man wearing a Hawaiian shirt eats a banana instead of pastries.",
+      "Man taking a bite of a half peeled banana. ",
+      "a person eating a banana in a kitchen",
+      "A man eating a banana at a kitchen counter."
+    ]
+  },
+  {
+    "parquet_row": 2771,
+    "file_name": "COCO_val2014_000000182611.jpg",
+    "id": 339610,
+    "captions": [
+      "A man making his plate with a table full of food. ",
+      "People serving themselves food from a buffet table in a private home.",
+      "Two people with lots of food on a table and each has a plate",
+      "A large bunch of food is on a kitchen table.",
+      "A nman with tattos picks up food from a table."
+    ]
+  },
+  {
+    "parquet_row": 3033,
+    "file_name": "COCO_val2014_000000532671.jpg",
+    "id": 374175,
+    "captions": [
+      "A blue motorcycle parked on street next to hill.",
+      "A blue motorcycle glistens in the light of a sunset.",
+      "A motorcycle parked on the side of a road.",
+      "A dark blue motorcycle is parked on the drive.",
+      "A motorcycle parked at sunset on a gravel surface."
+    ]
+  },
+  {
+    "parquet_row": 2233,
+    "file_name": "COCO_val2014_000000135690.jpg",
+    "id": 269510,
+    "captions": [
+      "A man riding on the back of a dirt bike in the air.",
+      "A person on a motorcycle high in the air.",
+      "The motocross rider performs a jump in mid-air.",
+      "A person jumping high in the air holding onto the back of a dirt bike. ",
+      "A man on a motorcycle is in mid air."
+    ]
+  },
+  {
+    "parquet_row": 356,
+    "file_name": "COCO_val2014_000000568893.jpg",
+    "id": 36322,
+    "captions": [
+      "A hotel room with a flat screen tv, chair, and bed. ",
+      "A computer terminal sits adopt a wooden item of furniture in a bedroom setting.",
+      "A room with a bed and a television on a chest of drawers.",
+      "A living room with a chair and a flat screen TV.",
+      "A room with a bed, a chair, and a television."
+    ]
+  },
+  {
+    "parquet_row": 2418,
+    "file_name": "COCO_val2014_000000148077.jpg",
+    "id": 290221,
+    "captions": [
+      "A plane just having taken off from the ground ",
+      "An airplane equipped for water landing taking off.",
+      "Pontoon propeller airplane taking off near a docked cruise ship.",
+      "A large sea plane has engines on both wings.",
+      "a green and white water plane flying over the water"
+    ]
+  },
+  {
+    "parquet_row": 1728,
+    "file_name": "COCO_val2014_000000078035.jpg",
+    "id": 199119,
+    "captions": [
+      "A bathroom showing the bathtub and the sink and mirror.",
+      "a mirror a tub and a sink and some towels",
+      "The interior of a bathroom with bathtub and corner sink.",
+      "A bathroom with a large white tub next to a sink.",
+      "A simple bathroom with tile surrounds and green floor."
+    ]
+  },
+  {
+    "parquet_row": 130,
+    "file_name": "COCO_val2014_000000206260.jpg",
+    "id": 10725,
+    "captions": [
+      "Assorted flavored donuts being grabbed by multiple hands.",
+      "A group of people with a bunch of doughnuts. ",
+      "Individuals holding pastries or donuts of some kind",
+      "Several people holding pastries in front of the camera.",
+      "A group of people are putting their sweet treats all towards each other.  "
+    ]
+  },
+  {
+    "parquet_row": 122,
+    "file_name": "COCO_val2014_000000468508.jpg",
+    "id": 10100,
+    "captions": [
+      "A red motorcycle parked on a sidewalk near multi-story buildings.",
+      "A motorcycle that is parked on the side of the road.",
+      "A motorcycle is parked on a cobblestone road",
+      "A red motorcycle parked on a brick street.",
+      "Motorcycle parked along brick paved street with shops."
+    ]
+  },
+  {
+    "parquet_row": 383,
+    "file_name": "COCO_val2014_000000115229.jpg",
+    "id": 38600,
+    "captions": [
+      "A  lawn sitting on a snowy sidewalk by a hydrant.",
+      "a lawn chair on a sidewalk in the snow",
+      "A lawn chair on a snowy sidewalk in the rain",
+      "A lawn chair sits outside in the snow.",
+      "A chair sitting at a fire hydrant near a road."
+    ]
+  },
+  {
+    "parquet_row": 895,
+    "file_name": "COCO_val2014_000000043997.jpg",
+    "id": 97333,
+    "captions": [
+      "A row of wall mounted sinks in a restroom.",
+      "A set of sinks and mirrors in a public restroom.",
+      "Picture of bathroom with four sinks, mirrors, and three open windows above them.",
+      "An empty public bathroom with a row sinks and yellow walls.",
+      "There is a bathroom with four sinks and mirrors"
+    ]
+  },
+  {
+    "parquet_row": 952,
+    "file_name": "COCO_val2014_000000565296.jpg",
+    "id": 101454,
+    "captions": [
+      "Long counter in center of room surrounded by grocery cases.",
+      "A kitchen area with a counter and refrigerators.",
+      "An empty grocery area with several trash and recycling containers.",
+      "A long table sits in the middle of the floor.\n",
+      "A long food preparation counter in a commercial kitchen."
+    ]
+  },
+  {
+    "parquet_row": 2069,
+    "file_name": "COCO_val2014_000000195306.jpg",
+    "id": 234180,
+    "captions": [
+      "A bathroom with a toilet, sink and bathtub.",
+      "a bathroom with a toilet a sink and a mirror",
+      "The bathroom in the home is clean and ready. ",
+      "A bathroom with a large tub layered in small green tile.",
+      "A bathroom with a toilet, sink, mirror, tub and window."
+    ]
+  },
+  {
+    "parquet_row": 2465,
+    "file_name": "COCO_val2014_000000275754.jpg",
+    "id": 297605,
+    "captions": [
+      "A small child in pajamas is holding bananas.",
+      "A smiling child in a blue sleeper holding two bananas and sitting on a kitchen counter.",
+      "A young child in a blue jumpsuit holds two bananas.",
+      "A child sitting on a counter with some bananas.",
+      "A boy in blue pajamas holding bananas on counter."
+    ]
+  },
+  {
+    "parquet_row": 108,
+    "file_name": "COCO_val2014_000000484751.jpg",
+    "id": 8833,
+    "captions": [
+      "Three computer screens showing a panoramic beach scene.",
+      "Three computer screens at a desk show a panoramic view of the ocean.",
+      "A desk with multiple computer screens forming one large screen.",
+      "A computer desk with a triple monitor computer setup.",
+      " There are three tvs with a keyboard in front of it"
+    ]
+  },
+  {
+    "parquet_row": 2298,
+    "file_name": "COCO_val2014_000000544122.jpg",
+    "id": 280030,
+    "captions": [
+      "A lady in bed with oxygen tube and a dog.",
+      "A woman is laying in a bed with a small dog. ",
+      "Lady using oxygen in bed with a little dog.",
+      "A lady with an oxygen tube on laying in bed with a dog.",
+      "A woman in bed with an oxygen tube and a dog."
+    ]
+  },
+  {
+    "parquet_row": 814,
+    "file_name": "COCO_val2014_000000017379.jpg",
+    "id": 88183,
+    "captions": [
+      "a flat screen TV embedded in a restroom mirror.",
+      "a tv in a bathroom mirror next to sinks",
+      "A football game on TV reflects in a bathroom mirror.",
+      "A flat screen TV adorns a bathroom mirror.",
+      "A photo of a video game in the middle of a large mirror in a bathroom. "
+    ]
+  },
+  {
+    "parquet_row": 2932,
+    "file_name": "COCO_val2014_000000381323.jpg",
+    "id": 359575,
+    "captions": [
+      "A cat sits on the edge of a bathroom sink.",
+      "A grey tabby cat sitting on the sink in a bathroom",
+      "A cat sitting up on a counter in a room.",
+      "A cat is sitting perched on the corner of a bathroom sink.",
+      "A grey and black cat sitting next to sink in a bathroom."
+    ]
+  },
+  {
+    "parquet_row": 2661,
+    "file_name": "COCO_val2014_000000435466.jpg",
+    "id": 323333,
+    "captions": [
+      "A kitchen area with shelves, counter and bar stools.",
+      "A red ceiling adorns the kitchen, which also has a cool black and white checkered countertop. ",
+      "View of kitchen with chairs, cupboard and large pantry unit.",
+      "A long dining room has bar and bar stools.",
+      "a kitchen with a lot of shelf and cupboard space "
+    ]
+  },
+  {
+    "parquet_row": 2872,
+    "file_name": "COCO_val2014_000000223335.jpg",
+    "id": 351355,
+    "captions": [
+      "A man riding a motorcycle on a racing track.",
+      "The motorcycle is on an extreme inward slant coming out of the turn.",
+      "A person on a racing motorcycle making a sharp right turn.",
+      "A person wearing a helmet rides a motorcycle.",
+      "A person riding a motorcycle around a tight turn on a race track."
+    ]
+  },
+  {
+    "parquet_row": 2232,
+    "file_name": "COCO_val2014_000000231450.jpg",
+    "id": 269417,
+    "captions": [
+      "A kitchen with a freezer refrigerator next to counters.",
+      "A bed and kitchen in very small room.",
+      "A bedsit with a kitchenette with white cabinets. ",
+      "A very large room with a bed and a kitchen.",
+      "A view of a small room with a bed, and small kitchenette."
+    ]
+  },
+  {
+    "parquet_row": 1718,
+    "file_name": "COCO_val2014_000000384952.jpg",
+    "id": 197759,
+    "captions": [
+      "a kitchen with a table a stove and a sink",
+      "A kitchen with a small wooden table near the stove.",
+      "A kitchen with a cutting board, stove and spice rack.",
+      "A small, neat, simple kithcen with lots of cupboards and a small work table in the middle of the room.",
+      "A kitchen has white cabinets, a wooden island, and a red pictcher holding various instruments."
+    ]
+  },
+  {
+    "parquet_row": 902,
+    "file_name": "COCO_val2014_000000084064.jpg",
+    "id": 97597,
+    "captions": [
+      "A bathroom with white tile and a beige toilet.   ",
+      "A view form the top of a bathroom of a toilet.",
+      "Overhead picture of a toilet in a white stall.",
+      "A photo looking down into a toilet bowl.",
+      "A bathroom stall with white tiled walls and motion sensors."
+    ]
+  },
+  {
+    "parquet_row": 1839,
+    "file_name": "COCO_val2014_000000511236.jpg",
+    "id": 208033,
+    "captions": [
+      "A white toilet sitting in front of a building under a window.",
+      "A toilet sits in a display window next to the street.",
+      "a white toilet hiding behind a glass case .",
+      "A white toilet and potted plant behind a glass window",
+      "A glass window of a storefront displays a new toilet in a bathroom."
+    ]
+  },
+  {
+    "parquet_row": 2413,
+    "file_name": "COCO_val2014_000000445658.jpg",
+    "id": 289913,
+    "captions": [
+      "A family kitchen cluttered with items on the counters",
+      "A kitchen filled with a stove top oven and a dishwasher.",
+      "A kitchen area features a white refrigerator a stove and other appliances and brown cabinets.",
+      "A kitchen counter is cluttered with cooking supplies. ",
+      "A kitchen has a lot of brown cabinets."
+    ]
+  },
+  {
+    "parquet_row": 1139,
+    "file_name": "COCO_val2014_000000577796.jpg",
+    "id": 120754,
+    "captions": [
+      "Three urinals mounted to a wall with white little dividers.",
+      "The men's restroom has white tiles on the wall.",
+      "A white tiled public restroom with three urinals",
+      "THREE URINALS ARE IN THE PUBLIC REST ROOM",
+      "Three urinals next to each other in a bathroom."
+    ]
+  },
+  {
+    "parquet_row": 26,
+    "file_name": "COCO_val2014_000000352538.jpg",
+    "id": 974,
+    "captions": [
+      "A brown purse is sitting on a green bench.",
+      "a brown purse abandoned on a green bench.",
+      "A woman's purse sitting on a park bench.",
+      "A leather purse laying on it's side on a green metal bench.",
+      "A purse sits alone on a park bench."
+    ]
+  },
+  {
+    "parquet_row": 3108,
+    "file_name": "COCO_val2014_000000144122.jpg",
+    "id": 383157,
+    "captions": [
+      "A small airplane flying through a blue sky.",
+      "A red plane flying in a cloudless sky",
+      "A small airplane flies in the sky during the daytime. ",
+      "a small plane flying in the air with a sky background",
+      "A red plane flying high in a clear blue sky."
+    ]
+  },
+  {
+    "parquet_row": 653,
+    "file_name": "COCO_val2014_000000488349.jpg",
+    "id": 69274,
+    "captions": [
+      "An angled view from the kitchen of an unfurnished home.",
+      "A view of a small kitchen area and an entry area beyond that.",
+      "The view of a kitchen from above leading into a dining room.",
+      "A kitchen has a stove burner on the counter.",
+      "A view of kitchen, dining area and living room of a house."
+    ]
+  },
+  {
+    "parquet_row": 2859,
+    "file_name": "COCO_val2014_000000269105.jpg",
+    "id": 350386,
+    "captions": [
+      "A white toilet sitting next to a green wall under a picture.",
+      "The letter A framed in a green bathroom.",
+      "There is a potted plant on the back of a toilet",
+      "A white toilet and some tissue in a room.",
+      "A commode with a plant on it under a picture on the wall."
+    ]
+  },
+  {
+    "parquet_row": 1731,
+    "file_name": "COCO_val2014_000000015006.jpg",
+    "id": 199169,
+    "captions": [
+      "A restroom filled with graffiti and two toilet stalls.",
+      "A public restroom has graffiti all over the stall walls.",
+      "Bathroom with two toilets and graffiti on the walls.",
+      "There is a large amount of graffiti drawn on the bathroom walls.",
+      "Bathroom stalls with graffiti written on the walls. "
+    ]
+  },
+  {
+    "parquet_row": 1393,
+    "file_name": "COCO_val2014_000000421307.jpg",
+    "id": 152159,
+    "captions": [
+      "Two airplane shaped kites flying through a blue sky.",
+      "Two airplane kites fly in the blue sky.",
+      "Two kites fashioned to look like planes in the sky.",
+      "two kites in the shape of World War I fighter planes",
+      "Two kites shaped like World War 1 German biplanes. "
+    ]
+  },
+  {
+    "parquet_row": 1138,
+    "file_name": "COCO_val2014_000000564699.jpg",
+    "id": 120565,
+    "captions": [
+      "A tiled bathroom altered to suit the needs of the handicapped.",
+      "a handicapped toilet with bars and a sink",
+      "This toilet is accessible to a handicapped person.",
+      "A toilet with extended help bars and a handle for lifting.",
+      "A small bathroom that appears to be handicapped accessory. "
+    ]
+  },
+  {
+    "parquet_row": 636,
+    "file_name": "COCO_val2014_000000155154.jpg",
+    "id": 67736,
+    "captions": [
+      "The bathroom is small and white and gray.",
+      "A small, white chamber contains various devices and doors.",
+      "A bathroom with significant modifications made to it.",
+      "A small bathroom on an airplane with handles on either side.",
+      "Some sort of bathroom facility, possibly in an airplane."
+    ]
+  },
+  {
+    "parquet_row": 881,
+    "file_name": "COCO_val2014_000000133503.jpg",
+    "id": 96820,
+    "captions": [
+      "A double decker bus driving while it snows.",
+      "Snowy city street with red, double decker bus",
+      "A double deck bus is headed down a snowy road.",
+      "Snowy city with a bus moving on the street",
+      "A double-decker bus makes its way down a snowy street."
+    ]
+  },
+  {
+    "parquet_row": 1378,
+    "file_name": "COCO_val2014_000000040446.jpg",
+    "id": 150355,
+    "captions": [
+      "A church with lots of wooden pews and an illuminated crucifix on the wall.",
+      "A row of pews in a church facing a crucifix.",
+      "The crucifix on the wall of the church is beautifully backlit.",
+      "A view from the back of a church.",
+      "A sole person sits in the front pew of a large church."
+    ]
+  },
+  {
+    "parquet_row": 418,
+    "file_name": "COCO_val2014_000000010363.jpg",
+    "id": 42156,
+    "captions": [
+      "A gray cat standing on top of a black car.",
+      "A cat standing on the hood of a car.",
+      "Grey color cat standing on hood of car in garage",
+      "A gray cat on the hood of a black car",
+      "A cat sitting on the hood of a parked black car in a garage."
+    ]
+  },
+  {
+    "parquet_row": 379,
+    "file_name": "COCO_val2014_000000564003.jpg",
+    "id": 38356,
+    "captions": [
+      "A restroom stall with a white toilet and a toilet paper dispenser.",
+      "A public toilet seat with public toilet paper.",
+      "The small room contains a toilet and toilet paper dispenser. ",
+      "A toilet sits under a toilet paper dispenser.",
+      "A toilet and toilet paper dispenser are in the stall."
+    ]
+  },
+  {
+    "parquet_row": 1556,
+    "file_name": "COCO_val2014_000000130826.jpg",
+    "id": 171485,
+    "captions": [
+      "Two men sitting next to each other on a wooden bench.",
+      "two elder people sit on a bench on a bus street",
+      "An elderly man and woman sit on a bench on a busy sidewalk.",
+      "an older couple sitting on a bench talking ",
+      "An older couple sitting on a public bench in a city."
+    ]
+  },
+  {
+    "parquet_row": 396,
+    "file_name": "COCO_val2014_000000028389.jpg",
+    "id": 39807,
+    "captions": [
+      "A plane parked next to a truck next to a house.",
+      "A garage with a car inside, a red truck and a small airplane. ",
+      "A truck and an airplane parked outside of a home. ",
+      "a red truck  an airplane and a car in a garage",
+      "A truck and a propeller plane are parked near a house."
+    ]
+  },
+  {
+    "parquet_row": 1470,
+    "file_name": "COCO_val2014_000000213816.jpg",
+    "id": 162431,
+    "captions": [
+      "a close up of a public transit train with its doors open",
+      "A subway car with an open door parked next to a platform",
+      "An open door of a blue passenger rail line",
+      "A passenger train's door is open at the station platform.",
+      "A photo of the open door of a train."
+    ]
+  },
+  {
+    "parquet_row": 1408,
+    "file_name": "COCO_val2014_000000407146.jpg",
+    "id": 153212,
+    "captions": [
+      "A group of people boarding in airplane on a runway..",
+      "Several people boarding a plane in the water",
+      "Several people approach a plane that is on the water.",
+      "A group boarding a white and green biplane.",
+      "People are standing near an airplane on the water."
+    ]
+  },
+  {
+    "parquet_row": 2472,
+    "file_name": "COCO_val2014_000000308506.jpg",
+    "id": 298660,
+    "captions": [
+      "There is a person sitting on the toilet using the bathroom ",
+      "A blond person is using the toilet and smiling.",
+      "A person on a white toilet in a room.",
+      "A photograph of a person sitting on a toilet seat.",
+      "The hiker with a backpack is sitting on the toilet."
+    ]
+  },
+  {
+    "parquet_row": 1083,
+    "file_name": "COCO_val2014_000000398385.jpg",
+    "id": 115952,
+    "captions": [
+      "A group of traffic lights sitting above an intersection.",
+      "The sign shining down over the street lights",
+      "A picture of a stoplight from a window.",
+      "The sun surrounded by an airplane and traffic lights ",
+      "Several street lights and an airplane flying overhead."
+    ]
+  },
+  {
+    "parquet_row": 177,
+    "file_name": "COCO_val2014_000000425690.jpg",
+    "id": 15332,
+    "captions": [
+      "An overview picture of a street at night.",
+      "A busy street intersection illuminated by streetlights and signs.",
+      "A street camera showing an empty street in the nighttime. ",
+      "The city streets are dark and deserted at night.",
+      "a night view of a street with lights from cars"
+    ]
+  },
+  {
+    "parquet_row": 2988,
+    "file_name": "COCO_val2014_000000362343.jpg",
+    "id": 368501,
+    "captions": [
+      "A busy road with people on bikes and in vehicles is shown.",
+      "a person on a bicycle a bus a truck and a child",
+      "The man is riding his bike down the busy city street. ",
+      "A person on bicycle next to a black truck and child on sidewalk.",
+      "A kid is standing at the bus stop beside a busy street"
+    ]
+  },
+  {
+    "parquet_row": 1881,
+    "file_name": "COCO_val2014_000000479950.jpg",
+    "id": 216593,
+    "captions": [
+      "A group of  people sitting around a table on laptops.",
+      "A conference table full of people working on computers, with stacks of paper covering the table.",
+      "A group of people sitting around a table and standing in the room.",
+      "Laptops sitting on both sides of a table with people working at them.",
+      "There is a group of people working at the large desk. "
+    ]
+  },
+  {
+    "parquet_row": 2196,
+    "file_name": "COCO_val2014_000000386457.jpg",
+    "id": 265168,
+    "captions": [
+      "Cat wedged between two large oak doors trying to get out.",
+      "a cat looking out from an open doorway ",
+      "a cat stares through an opening between two doors ",
+      "A cat peeking out from behind a door.",
+      "A cat is trying to squeeze through a door."
+    ]
+  },
+  {
+    "parquet_row": 511,
+    "file_name": "COCO_val2014_000000230008.jpg",
+    "id": 51216,
+    "captions": [
+      "a traffic motorcycle cop waits to give a ticket",
+      "A police officer on a motorcycle sitting at the corner. ",
+      "A police officer is outside on his bike.",
+      "Police officer laying a speed trap for the purpose of writing a ticket.",
+      "A police man on a motorcycle is idle in front of a bush."
+    ]
+  },
+  {
+    "parquet_row": 1550,
+    "file_name": "COCO_val2014_000000437432.jpg",
+    "id": 171027,
+    "captions": [
+      "a person waits by a sign for something maybe a bus",
+      "A person standing on the sidewalk next to a sign.",
+      "A person with a backpack standing on the sidewalk near a street sign and fire hydrant.",
+      "Black and white photograph of someone with a backpack under a street sign",
+      "A woman standing next to a fire hydrant wearing  a backpack."
+    ]
+  },
+  {
+    "parquet_row": 322,
+    "file_name": "COCO_val2014_000000220255.jpg",
+    "id": 32358,
+    "captions": [
+      "A large commercial airplane sitting on the runway.",
+      "An airplane parked in the middle of a runway.",
+      "Two commercial aircraft taxiing on the airport tarmac. ",
+      "A passenger plane driving along an airport runway.",
+      "A couple of planes on  the runway of an airport."
+    ]
+  },
+  {
+    "parquet_row": 2261,
+    "file_name": "COCO_val2014_000000196681.jpg",
+    "id": 273587,
+    "captions": [
+      "An airplane flying in the sky above a mountain.",
+      "A landscape of some mountains with a plane flying above them.",
+      "some tree and mountains and a white airplane ",
+      "An airplane can be seen flying over a mountain.",
+      "A small plane flying high above a mountain on a clear day."
+    ]
+  },
+  {
+    "parquet_row": 1200,
+    "file_name": "COCO_val2014_000000423767.jpg",
+    "id": 128229,
+    "captions": [
+      "A colorful jet is sitting patiently on a runway.",
+      "A fighter jet landing on an airport runway",
+      "A blue fighter jet on a runway surrounded by mountains.",
+      "A jet plane with the number 1 on it, standing on an airstrip. ",
+      "A photo of a blue fighter jet on a runway."
+    ]
+  },
+  {
+    "parquet_row": 2574,
+    "file_name": "COCO_val2014_000000149222.jpg",
+    "id": 313065,
+    "captions": [
+      "The computer monitor has a framed picture near it.",
+      "A computer desktop with other office supplies and papers.",
+      "A desk with a pc, including keyboard and mouse",
+      "a keyboard and a monitor a mouse and a picture",
+      "A view of a desktop computer that is online."
+    ]
+  },
+  {
+    "parquet_row": 2533,
+    "file_name": "COCO_val2014_000000545978.jpg",
+    "id": 306532,
+    "captions": [
+      "A couple of people on motor bikes on a dirt road.",
+      "Two people in protective gear riding dirt bikes.",
+      "Two young motor bike riders compete on a muddy road",
+      "Two riders on dirt bikes in full safety gear.",
+      "a pair of men with eye glasses and hats riding motorcycles"
+    ]
+  },
+  {
+    "parquet_row": 1481,
+    "file_name": "COCO_val2014_000000183176.jpg",
+    "id": 163618,
+    "captions": [
+      "A man on a motorcycle with a woman on back",
+      "A man is on a motorcycle with a woman riding behind him.",
+      "Two people on a motorcycle in front of a white house.",
+      "Male and female posing on a parked motorcycle",
+      "A man riding a motorcycle with a woman on the back."
+    ]
+  },
+  {
+    "parquet_row": 2364,
+    "file_name": "COCO_val2014_000000250240.jpg",
+    "id": 288188,
+    "captions": [
+      "A mirror, sink, towel, toilet paper, mop and toilet sitting in a bathroom.",
+      "A mop sits in the corner of a tiled bathroom.",
+      "A mop is standing in the corner of the bathroom near a towel rack.",
+      "A bathroom features black and white tile and a sink and toilet.",
+      "A bathroom with a couple of towels hanging on the rack and a mop in the corner."
+    ]
+  },
+  {
+    "parquet_row": 787,
+    "file_name": "COCO_val2014_000000170041.jpg",
+    "id": 85147,
+    "captions": [
+      "A tiled shower, molded plastic bathtub, shelf, mirror, wooden vanity, lamp, and sink make up a beige colored bathroom.",
+      "a bathroom decorated with some shelves and with a seperate bathtub and shower",
+      "A bathroom with a separate tub and shower",
+      "A bathroom with a shower and tub and metal towel rack",
+      "View of three pieces of a bathroom in tons of beige."
+    ]
+  },
+  {
+    "parquet_row": 2885,
+    "file_name": "COCO_val2014_000000409581.jpg",
+    "id": 353324,
+    "captions": [
+      "A boy carrying a surfboard on a busy sidewalk.",
+      "a guy holding a surfboard as he walks down the street ",
+      "A man carries a surfboard with a pink towel hanging from it.",
+      "A young person is carrying a surfboard and towel.",
+      "A young man is carrying his surf board on the beach."
+    ]
+  },
+  {
+    "parquet_row": 284,
+    "file_name": "COCO_val2014_000000186697.jpg",
+    "id": 27174,
+    "captions": [
+      "A peson riding a bike down a long narrow road.",
+      "A man is riding a bike down a road.",
+      "A person riding a bicycle down a road with trees.",
+      "A person rides a bike down the road.",
+      "This is an image of a person riding a bicycle"
+    ]
+  },
+  {
+    "parquet_row": 187,
+    "file_name": "COCO_val2014_000000117425.jpg",
+    "id": 17147,
+    "captions": [
+      "A toddler celebrates his birthday with a cupcake.",
+      "A young boy with a spoon looking at a birthday cupcake.",
+      "A baby holding a spoon looking at a cupcake and candle.",
+      "A child holds a spoon and looks at a cupcake.",
+      "a young child looking at a birthday cupcake"
+    ]
+  },
+  {
+    "parquet_row": 2708,
+    "file_name": "COCO_val2014_000000407017.jpg",
+    "id": 331293,
+    "captions": [
+      "two people in a kitchen area preparing food on a stove",
+      "A man and a woman preparing food in a kitchen.",
+      "A man and woman in kitchen preparing food by a stove.",
+      "Two people in a kitchen standing next to an industrial stove.",
+      "A woman smiles as a man cooks on a stove."
+    ]
+  },
+  {
+    "parquet_row": 933,
+    "file_name": "COCO_val2014_000000413096.jpg",
+    "id": 100019,
+    "captions": [
+      "A plane on the runway is being led by a tow cart",
+      "Large airplane being tugged by a small airport vehicle. ",
+      "A large white and blue plane is at the airport.",
+      "A commercial jet liner being taxied on runway.",
+      "AIRPLANE AT AN AIRPORT ON THE TARMAC WITH A VEHICLE IN FRONT OF IT"
+    ]
+  },
+  {
+    "parquet_row": 1185,
+    "file_name": "COCO_val2014_000000438024.jpg",
+    "id": 125910,
+    "captions": [
+      "A city with a river in the middle with boats docked",
+      "an image of several boats docked in the water",
+      "A row of boats on a river next to multiple buildings.",
+      "Boats on a canal of water going between rows of buildings.",
+      "Several boats that are tied up in a canal. "
+    ]
+  },
+  {
+    "parquet_row": 326,
+    "file_name": "COCO_val2014_000000466085.jpg",
+    "id": 32967,
+    "captions": [
+      "A bathroom that has been gutted with the shower basin the only thing left.",
+      "A bathroom that is under construction with a standing shower.",
+      "an unfinished bathroom with a sink and pipes on the floor",
+      "A shower base is installed as a bathroom undergoes renovations.",
+      "A rundown bathroom is being stripped and remodeled."
+    ]
+  },
+  {
+    "parquet_row": 953,
+    "file_name": "COCO_val2014_000000484723.jpg",
+    "id": 101562,
+    "captions": [
+      "Lovingly restored antique double decker buses in London",
+      "Two double deck buses are next to each other",
+      "two double decker buses sit next to each other in a parking lot",
+      "Two red and green double-decker buses sit side-by-side. ",
+      "Double decker buses sit side by side in a parking lot."
+    ]
+  },
+  {
+    "parquet_row": 413,
+    "file_name": "COCO_val2014_000000524202.jpg",
+    "id": 41018,
+    "captions": [
+      "The Space Shuttle is being transported by a NASA jumbo jet.",
+      "An airplane carrying a space shuttle in air. ",
+      "A space shuttle is resting on top of an airplane.",
+      "A NASA Jet being transported by a 747 Airliner.",
+      "Airplane flying in the sky carrying the space shuttle."
+    ]
+  },
+  {
+    "parquet_row": 1857,
+    "file_name": "COCO_val2014_000000172886.jpg",
+    "id": 213667,
+    "captions": [
+      "A bathroom with two sinks mounted on a wall.",
+      "looking into a lighted bathroom with double sinks",
+      "A white bathroom with two separate white sinks.",
+      "a bathroom with two sinks and a mirror",
+      "An orderly bathroom with two sinks and a large mirror."
+    ]
+  },
+  {
+    "parquet_row": 2603,
+    "file_name": "COCO_val2014_000000056580.jpg",
+    "id": 316843,
+    "captions": [
+      "An old time car is parked at the curb near a stop sign.",
+      "An old car is parked next to a stop sign.",
+      "A classic car at a stop sign during the day.",
+      "A vintage car sitting next to a red stop sign.",
+      "A car parked next to a stop sign."
+    ]
+  },
+  {
+    "parquet_row": 1494,
+    "file_name": "COCO_val2014_000000307145.jpg",
+    "id": 165021,
+    "captions": [
+      "A kitchen with old wooden cabinets and a stove top oven.",
+      "A country-style kitchen with red tile and white cabinets.",
+      "Wooden central counter-top in a tiled kitchen ",
+      "A kitchen scene complete with an oven, range and a refrigerator.",
+      "A KITCHEN WITH A SINK AND TABLE IN IT "
+    ]
+  },
+  {
+    "parquet_row": 666,
+    "file_name": "COCO_val2014_000000384111.jpg",
+    "id": 70044,
+    "captions": [
+      "A blue race car bed sitting next to a fake fuel pump.",
+      "A childs room has a blue car bed.",
+      "a car bed and a tool box dresser",
+      "A blue race car bed sits in the center of a room decorated with other types of racing decor.",
+      "an image of a bedroom setting with a toy car bed"
+    ]
+  },
+  {
+    "parquet_row": 1516,
+    "file_name": "COCO_val2014_000000149052.jpg",
+    "id": 167539,
+    "captions": [
+      "Two small airplanes parked on a lush green field.",
+      "Two small planes parked in an open grassy field.",
+      "THERE ARE TWO AIR PLANES PARKED ON THE GRASS ",
+      "Two propeller aircraft parked outside a rural hangar.",
+      "Two planes sit together on the grass. "
+    ]
+  },
+  {
+    "parquet_row": 1455,
+    "file_name": "COCO_val2014_000000577946.jpg",
+    "id": 160537,
+    "captions": [
+      "Some pots and pans that are in a room.",
+      "an old kitchen that has dim lighting ",
+      "a shelf with many items on it next to a table with pots and bowl",
+      "A room full of pots and pans on wooden shelves.",
+      "A photo of an old kitchen with pots and pans everywhere."
+    ]
+  },
+  {
+    "parquet_row": 858,
+    "file_name": "COCO_val2014_000000254172.jpg",
+    "id": 93812,
+    "captions": [
+      "A woman with a giraffe , parrot and kangaroo near the eiffel tower",
+      "A giraffe standing next to a lizard in front of a kangaroo beneath a parrot with a blond woman uner the Eiffel tower.",
+      "Eifel tower in the back with a person, giraffe, bird and kangaroo  in front.",
+      "A woman standing in front of the Eiffel Tower surrounded by photo shopped animals.",
+      "a group of animals standing in front of the eiffel tower"
+    ]
+  },
+  {
+    "parquet_row": 2745,
+    "file_name": "COCO_val2014_000000463066.jpg",
+    "id": 336253,
+    "captions": [
+      "A cat perched on top of  a white toilet seat.",
+      "A cute little cat sticking its head in a toilet.",
+      "a cat in a bath room looking inside of a toilet bowl",
+      "A cat stands at the seat of a toilet.",
+      "A grey and white cat sticking its head into a toilet."
+    ]
+  },
+  {
+    "parquet_row": 1093,
+    "file_name": "COCO_val2014_000000275270.jpg",
+    "id": 116874,
+    "captions": [
+      "A very clean sink that is in the bathroom.",
+      "A bathroom sink with soap lotion and hand towel",
+      "A bathroom scene with focus on the bathroom sink.",
+      "A bathroom counter with toiletries and natural decor. ",
+      "a light brown bathroom with a white sink and mirror"
+    ]
+  },
+  {
+    "parquet_row": 2874,
+    "file_name": "COCO_val2014_000000216428.jpg",
+    "id": 352397,
+    "captions": [
+      "a cat drinking from a toilet and the cat on top of the toilet",
+      "A cat on a toilet seat in some dirty washroom.",
+      "A black and white cat standing on top of a white toilet.",
+      "A cat is standing on top of a toilet.",
+      "there is a black and white cat drinking from a toilet"
+    ]
+  },
+  {
+    "parquet_row": 2799,
+    "file_name": "COCO_val2014_000000259519.jpg",
+    "id": 344863,
+    "captions": [
+      "A laptop sits on a metal table by a metal stool.",
+      "A laptop computer rests on a small table behind french doors. ",
+      "A table that has a laptop computer on it.",
+      "there is a lap top that is on a small table",
+      "A laptop with a mouse is on a small desk."
+    ]
+  },
+  {
+    "parquet_row": 2654,
+    "file_name": "COCO_val2014_000000186980.jpg",
+    "id": 322432,
+    "captions": [
+      "A wooden table with two chairs next to a sink.",
+      "A table and chairs in a small kitchen.",
+      "a wooden dinette table and two chairs with place settings",
+      "A very pretty kitchen with a small wooden dining table.",
+      "A table sitting in a kitchen area with a fridge"
+    ]
+  },
+  {
+    "parquet_row": 292,
+    "file_name": "COCO_val2014_000000297414.jpg",
+    "id": 28419,
+    "captions": [
+      "A kitchen filled with dishes and appliances with lots of cupboards..",
+      "A kitchen scene is shown with appliances and counters.",
+      "A kitchen with dark cabinets and stainless steel appliances.",
+      "Lovely , clean dark set kitchen displayn newly remodeled.",
+      "a kitchen with black cupboards and a silver stove"
+    ]
+  },
+  {
+    "parquet_row": 2495,
+    "file_name": "COCO_val2014_000000276892.jpg",
+    "id": 301783,
+    "captions": [
+      "A giraffe and a zebra stand on a concrete area near rocks.",
+      "Looking down at a giraffe and a zebra and their shadows",
+      "A giraffe and zebra are standing next to each other.",
+      "A giraffe and zebra standing on sand in a zoo exhibit.",
+      "A giraffe and a zebra in a dirt field."
+    ]
+  },
+  {
+    "parquet_row": 2600,
+    "file_name": "COCO_val2014_000000304749.jpg",
+    "id": 316431,
+    "captions": [
+      "The woman is taking a picture in the bathroom mirror. ",
+      "A picture of a woman in a mirror. ",
+      "A woman's midsection reflected in a round mirror.",
+      "A circular mirror reflecting a woman's stomach in turquoise shirt.",
+      "A selfie taken of a person from the neck down. "
+    ]
+  },
+  {
+    "parquet_row": 700,
+    "file_name": "COCO_val2014_000000412184.jpg",
+    "id": 73252,
+    "captions": [
+      "An airplane parked in front of a small airport.",
+      "A small plane on a run way with a passenger.",
+      "A man looks at the outside of a small plane.",
+      "People climbing in to a light aircraft at a small airport",
+      "a small plane on an air port run way"
+    ]
+  },
+  {
+    "parquet_row": 2187,
+    "file_name": "COCO_val2014_000000185922.jpg",
+    "id": 263857,
+    "captions": [
+      "A row of motorcycles parked next to each other.",
+      "Many motor bikes parked in front of a building.",
+      "a bunch of motorcycles parked beside a building ",
+      "a number of motorcycles parked near each other near a building",
+      "Motorcycles parked in a row outside of metropolitan building."
+    ]
+  },
+  {
+    "parquet_row": 2986,
+    "file_name": "COCO_val2014_000000283131.jpg",
+    "id": 368437,
+    "captions": [
+      "Doorway view into bathroom area with sink, toilet and tub.",
+      "A bathroom with vanity with sink, toilet and tub.",
+      "A bathroom is shown with a bag on the counter.",
+      "A picture of a old but clean bathroom. ",
+      "A bathroom with a plastic bag on the counter."
+    ]
+  },
+  {
+    "parquet_row": 1002,
+    "file_name": "COCO_val2014_000000427338.jpg",
+    "id": 106595,
+    "captions": [
+      "A city made out of stone brick with large arches.",
+      "Two men are riding motorcycles through some ruins.",
+      "Person on motorcycle in a very scenic rock area.",
+      "A person riding a motorcycle in an abandoned stone building",
+      "a man taking a picture of a narrow walkway"
+    ]
+  },
+  {
+    "parquet_row": 669,
+    "file_name": "COCO_val2014_000000230190.jpg",
+    "id": 70093,
+    "captions": [
+      "A computer keyboard next to a mouse and remote control sitting on top of a table.",
+      "There is a keyboard, mouse, and remote, on a conference table",
+      "A very clean shiny desk near a window",
+      "A black and white image of a glossy table with a keyboard, mouse, and remote on it. ",
+      "A desk that has some items on it."
+    ]
+  },
+  {
+    "parquet_row": 1893,
+    "file_name": "COCO_val2014_000000182715.jpg",
+    "id": 217423,
+    "captions": [
+      "A little girl cutting up food on a  cutting board.",
+      "The little girl is cutting up the fruit at the table. ",
+      "A little girl holds a knife next to a cutting board.",
+      "A very young girl with a knife cutting something on a board.",
+      "A child with a knife cuts a food item."
+    ]
+  },
+  {
+    "parquet_row": 1554,
+    "file_name": "COCO_val2014_000000388534.jpg",
+    "id": 171463,
+    "captions": [
+      "A large sink next to a kitchen in a hotel room.",
+      "A motel room layout includes a garden tub in an open area.",
+      "A hotel room with a white bed and tub.",
+      "A hotel room with a separate bathroom area containing a bathtub",
+      "Nice bathroom has a large white bath tub"
+    ]
+  },
+  {
+    "parquet_row": 1105,
+    "file_name": "COCO_val2014_000000469638.jpg",
+    "id": 117856,
+    "captions": [
+      "A bathroom that is very clean and white.",
+      "A white bathroom looking at the cabinet sink",
+      "a white bathroom with a black and white shower curtain",
+      "A bathroom sink under a window.next to a shower.",
+      "The small bathroom is very clean and empty."
+    ]
+  },
+  {
+    "parquet_row": 2621,
+    "file_name": "COCO_val2014_000000023369.jpg",
+    "id": 318856,
+    "captions": [
+      "This motorcycle is parked on the side of the grass.",
+      "A motorcycle with a side satchel compartment sitting in a parking lot.",
+      "A black motorcycle parked on the side of a road.",
+      "A motorcycle parked near a grassy area with a flag in the background",
+      "A motorcycle outside parked somewhere in a park-like setting."
+    ]
+  },
+  {
+    "parquet_row": 2818,
+    "file_name": "COCO_val2014_000000548523.jpg",
+    "id": 346102,
+    "captions": [
+      "Some steel counters that have various items on them.",
+      "A kitchen with lots of clutter on top of it's counter tops.",
+      "a kitchen filled with assorted bowl and trays\n",
+      "A kitchen area with a stove and various pots and pans.",
+      "A kitchen industrial in look with many things on the counters."
+    ]
+  },
+  {
+    "parquet_row": 2281,
+    "file_name": "COCO_val2014_000000026982.jpg",
+    "id": 275090,
+    "captions": [
+      "Two motorcycles parked next to each other on a lush green field.",
+      "Two motorcycles that appear to be antiques sitting in grass. ",
+      "a close up of two motorcycles parked on a green field of grass",
+      "Two antique motorcycles parked side by side in the grass.",
+      "Two black motor cycles parked in a grassy field. "
+    ]
+  },
+  {
+    "parquet_row": 899,
+    "file_name": "COCO_val2014_000000099425.jpg",
+    "id": 97472,
+    "captions": [
+      "A large crowd of motorcycle enthusiasts at a motorcycle event.",
+      "Pedestrians make their way past motorcycle traffic on a street.",
+      "Some motorcycle riders are biking through a festival",
+      "A group of bikers make their way through the intersection in town, where tents and flags are set up.",
+      "A three wheeler and a motorcycle stopping at at stop sign."
+    ]
+  },
+  {
+    "parquet_row": 2804,
+    "file_name": "COCO_val2014_000000404462.jpg",
+    "id": 345131,
+    "captions": [
+      "A black and white photograph of something I cannot quite make out. ",
+      "a black and white photo of a something on display",
+      "Black and white photograph of a vase in display case.",
+      "A weird box with a strange object inside of it;",
+      "An unclear photo of some type of plumbing."
+    ]
+  },
+  {
+    "parquet_row": 1328,
+    "file_name": "COCO_val2014_000000084447.jpg",
+    "id": 146533,
+    "captions": [
+      "A motorcycle driver sitting next to his motorcycle. ",
+      "A man sitting next to a motorcycle in the middle of a road.",
+      "A man sitting on the road next to his dirt bike",
+      "A man in body suit resting against a motorcycle.",
+      "A motorcyclist sits on the ground next to his motorcycle in the middle of a road in a wooded area."
+    ]
+  },
+  {
+    "parquet_row": 229,
+    "file_name": "COCO_val2014_000000123843.jpg",
+    "id": 21740,
+    "captions": [
+      "A white bathroom has a white shower curtain.",
+      "A bathroom with a mirror, lighting and bathtub with shower combo",
+      "The view of the shower, sink, and towel rack.",
+      "A white and bright bathroom with silver fixtures.",
+      "a bathroom with a mirror sink towel and shower curtain"
+    ]
+  },
+  {
+    "parquet_row": 938,
+    "file_name": "COCO_val2014_000000051844.jpg",
+    "id": 100328,
+    "captions": [
+      "four lambs grazing in a fenced in pasture",
+      "A black sheep stands among white sheep in a paddock",
+      "A picture of a field with multiple animals grazzing.",
+      "two white sheep, a black goat and a white goat in a field",
+      "A group of sheep in a big field."
+    ]
+  },
+  {
+    "parquet_row": 131,
+    "file_name": "COCO_val2014_000000489528.jpg",
+    "id": 10730,
+    "captions": [
+      "An outside doorway to a restroom showing a destroyed wall and damaged floor.",
+      "A doorway  looking into a demolished bathroom",
+      "A doorway leading into a delapitated wall in a room.",
+      "A bathroom with walls that are falling down and a toilet.",
+      "A broken door frame showing a a bathroom with a cement floor and a broken back wall"
+    ]
+  },
+  {
+    "parquet_row": 1292,
+    "file_name": "COCO_val2014_000000434958.jpg",
+    "id": 141016,
+    "captions": [
+      "A man is in a car holding a black cat.",
+      "A man with glasses wearing a hat holds a black cat.",
+      "a close up of a person holding a cat in a car",
+      "A man sits in a car holding his cat",
+      "A man wearing glasses in a car holding a cat."
+    ]
+  },
+  {
+    "parquet_row": 1643,
+    "file_name": "COCO_val2014_000000570782.jpg",
+    "id": 187008,
+    "captions": [
+      "Three computers without screens sit on a desk.",
+      "A desktop containing various computers missing their screens.",
+      "a desk with two laptops and a monitor",
+      "A computer desk is filled with laptop computers.",
+      "Three computers sit opened on top of the desk."
+    ]
+  },
+  {
+    "parquet_row": 1096,
+    "file_name": "COCO_val2014_000000368541.jpg",
+    "id": 117279,
+    "captions": [
+      "A picture of some people about to board a plane.",
+      "an air plane on an air port run way",
+      "A LINE OF PEOPLE ENTERING AN  AIRPLANE ON THE TARMAC",
+      "A crowd of people standing on top of an airport.",
+      "A line of people waiting to board a jumbo jet."
+    ]
+  },
+  {
+    "parquet_row": 271,
+    "file_name": "COCO_val2014_000000565635.jpg",
+    "id": 25232,
+    "captions": [
+      "two lines of motorcycles driving down the road while a crowd watches",
+      "A lot of spectators  watch a motorcade on Washington D.C. ",
+      "A street full of people parading down the road.",
+      "A parade of motorcycles in front of a national monument",
+      "Several people are lining the streets watching a parade."
+    ]
+  },
+  {
+    "parquet_row": 864,
+    "file_name": "COCO_val2014_000000315191.jpg",
+    "id": 94712,
+    "captions": [
+      "An airplane doing maneuvers with white smoke pouring out of it's back end.",
+      "An airplane in the sky doing a trick.",
+      "A plane leaves a long contrail in the air.",
+      "An airplane performing sky tricks leaving a trail behind.",
+      "A stream of smoke from a jet in the sky."
+    ]
+  },
+  {
+    "parquet_row": 2323,
+    "file_name": "COCO_val2014_000000353398.jpg",
+    "id": 283032,
+    "captions": [
+      "a sculpture made of spoons and an old toaster",
+      "A toaster in a kitchen with a face on top of a counter.",
+      "A toaster has several silver spoons around it.",
+      "A toaster, spoons and a wrench are on the counter.",
+      "The quizzical toaster with spoon feet also has facial features.\n"
+    ]
+  },
+  {
+    "parquet_row": 2940,
+    "file_name": "COCO_val2014_000000241124.jpg",
+    "id": 361893,
+    "captions": [
+      "A young man has his foot placed on a pole while another looks on. ",
+      "Two men hang out by a pole on a sunny day.",
+      "Two standing guys waiting at a bus stop.",
+      "Is he trying to stop the other man from crossing?",
+      "One man has his put on the pole and the other man has his hand on it. "
+    ]
+  },
+  {
+    "parquet_row": 1288,
+    "file_name": "COCO_val2014_000000437556.jpg",
+    "id": 140399,
+    "captions": [
+      "A kitten eating food out of a dish on the kitchen floor.",
+      "A kitten is eating cat food from its dish.",
+      "A cat that is eating some food on the ground.",
+      "Black and white cat eating from a bowl. ",
+      "a cat eats out of their food bowl dramaticly"
+    ]
+  },
+  {
+    "parquet_row": 870,
+    "file_name": "COCO_val2014_000000541274.jpg",
+    "id": 95627,
+    "captions": [
+      "A group of giraffe standing next to each other by tall trees.",
+      "Three giraffes stand close together in their habitat.",
+      "Several giraffes standing near some tall trees with leaves.",
+      "There are many giraffes standing among each other",
+      "Giraffes standing together and other animals in the background."
+    ]
+  },
+  {
+    "parquet_row": 2684,
+    "file_name": "COCO_val2014_000000285433.jpg",
+    "id": 326534,
+    "captions": [
+      "A toilet with a black seat cover next to a sink.",
+      "There is a toilet and sink in a bathroom.",
+      "A white bathroom has a black toilet cover.",
+      "A toilet with its lid up next to the sink. ",
+      "a white sink and a white toilet with a black lid"
+    ]
+  },
+  {
+    "parquet_row": 2044,
+    "file_name": "COCO_val2014_000000328462.jpg",
+    "id": 230615,
+    "captions": [
+      "Lady working in a kitchen while man sits at table watching TV.",
+      "A woman sitting next to a stove top oven.",
+      "A kitchen room with a lady by the refrigerator and a man seated at a table.",
+      "A man watches TV while a woman tends to the kitchen.",
+      "A man and a woman in a very small kitchen together."
+    ]
+  },
+  {
+    "parquet_row": 1620,
+    "file_name": "COCO_val2014_000000562289.jpg",
+    "id": 182284,
+    "captions": [
+      "A cat sitting behind a white toilet next to a rug.",
+      "A CAT IS SITTING NEAR A TOILET SEAT",
+      "A cat is peering out from behind a toilet.",
+      "Small grey and white cat sticking its head out from behind a toilet. ",
+      "gray and white cat hiding underneath a toilet"
+    ]
+  },
+  {
+    "parquet_row": 2633,
+    "file_name": "COCO_val2014_000000501315.jpg",
+    "id": 320678,
+    "captions": [
+      "The racer drives the motorcycle around the curve.",
+      "A motorcycle rider rounding a bend on a green motorcycle.",
+      "A person on a racing motorcycle making a sharp right turn.",
+      "A person on a motor bike on a road.",
+      "A motorcycle racer coming around a turn on a green bike."
+    ]
+  },
+  {
+    "parquet_row": 1879,
+    "file_name": "COCO_val2014_000000409842.jpg",
+    "id": 216230,
+    "captions": [
+      "A shower door with a white towel hanging from it.",
+      "A towels hanging from a towels rack outside a shower.",
+      "A white towel hanging on a glass shower door.",
+      "A white towel hanging on a glass shower door.",
+      "A frameless glass shower door with a white towel hanging from the handle. "
+    ]
+  },
+  {
+    "parquet_row": 585,
+    "file_name": "COCO_val2014_000000531061.jpg",
+    "id": 61636,
+    "captions": [
+      "two people riding on a motorcycle on a road",
+      "A man and woman riding on a motorcycle down a street.",
+      "Man riding motorcycle with someone rapped in pink sitting sideways.",
+      "A motorcycle driver faces forward with a covered passenger riding side saddle.",
+      "A man and a girl riding a motorbike on the road"
+    ]
+  },
+  {
+    "parquet_row": 1084,
+    "file_name": "COCO_val2014_000000051476.jpg",
+    "id": 116021,
+    "captions": [
+      "A series of images of pots filled with chocolate and desert.",
+      "A pictorial instruction on how to bake quadruple chocolate cake.",
+      "A bunch of Bowles with chocolate being mixed.",
+      "There is a picture guide to making chocolate cake",
+      "an image of split screen images of chocolate batter"
+    ]
+  },
+  {
+    "parquet_row": 1010,
+    "file_name": "COCO_val2014_000000533003.jpg",
+    "id": 107314,
+    "captions": [
+      "A kitchen counter top filled with appliances and a wooden shelf..",
+      "A kitchen with many things on the counter top",
+      "A variety of kitchen appliances lined up on a counter.",
+      "A row of appliances sit on a kitchen counter under the cabinet.",
+      "The counter holds many small appliances and tools for the kitchen."
+    ]
+  },
+  {
+    "parquet_row": 3051,
+    "file_name": "COCO_val2014_000000105757.jpg",
+    "id": 375528,
+    "captions": [
+      "Bathroom sink has a long counter space and 3 piece mirror.",
+      "A bathroom area with a  sink, mirror and cabinets.",
+      "Very plain interior bathroom with type of damage to the ceiling",
+      "a bah room with a sink a mirror and a toilet",
+      "A bathroom is decorated in several tones of white."
+    ]
+  },
+  {
+    "parquet_row": 2299,
+    "file_name": "COCO_val2014_000000326592.jpg",
+    "id": 280296,
+    "captions": [
+      "A goat in a field with a dog running beside it.",
+      "A small cow is outside with a couple of dogs. ",
+      "A goat and dogs in a rough autumn or winter field.",
+      "A goat and two dogs are running around outside.",
+      "Two goats and a dog in a field."
+    ]
+  },
+  {
+    "parquet_row": 2207,
+    "file_name": "COCO_val2014_000000477441.jpg",
+    "id": 266609,
+    "captions": [
+      "A large passenger jet sitting on top of an airport tarmac.",
+      "An airplane pulled up to a gate on the tarmac.",
+      "An airplane sits outside, ready at the airport.",
+      "A large jet is in the loading area.",
+      "An airplane and a person on the tarmac. "
+    ]
+  },
+  {
+    "parquet_row": 1076,
+    "file_name": "COCO_val2014_000000135613.jpg",
+    "id": 115084,
+    "captions": [
+      "A nice spacious bathroom with light brown tile.",
+      "A bathroom complete with a bathtub and a sink.",
+      "A bathroom with marble tile, a shower, tub and sink.",
+      "A spacious bathroom contains a large tub and sink with broad counter. ",
+      "there is a sink and shower/bathtub in the room"
+    ]
+  },
+  {
+    "parquet_row": 3059,
+    "file_name": "COCO_val2014_000000014352.jpg",
+    "id": 376449,
+    "captions": [
+      "A modern bathroom design with a skylight above the toilet.",
+      "A bathroom is decorated in white and tan.",
+      "A minimalistic bathroom with a sloping ceiling and skylight.",
+      "A new bathroom installed in an attic space",
+      "a toilet, sink, and shower in a bathroom with a skylight "
+    ]
+  },
+  {
+    "parquet_row": 2394,
+    "file_name": "COCO_val2014_000000234794.jpg",
+    "id": 289233,
+    "captions": [
+      "A vintage STOP sign in black & white",
+      "A black and white image of a wall with a stop sign on it.",
+      "A machine with a lit up stop sign mounted on it's side.",
+      "a lighted stop sign attached to the side of a building",
+      "A stop sign is on a large metal industrial machine."
+    ]
+  },
+  {
+    "parquet_row": 1754,
+    "file_name": "COCO_val2014_000000258285.jpg",
+    "id": 201203,
+    "captions": [
+      "Two large passenger jets flying over a beach filled with birds.",
+      "A plane is flying over a bird filed lake",
+      "Two airplanes are in the sky over blue water.",
+      "An airplane landing over an airplane on the ground.",
+      "A photo of two plans with water and birds surrounding it , one plane in the air one one the ground."
+    ]
+  },
+  {
+    "parquet_row": 2390,
+    "file_name": "COCO_val2014_000000403820.jpg",
+    "id": 288998,
+    "captions": [
+      "Large airplane flying below the clouds from underneath",
+      "A plane that is flying in the air.",
+      "A sky view looking up at the underside of an airplane.",
+      "A large plane with propellers high up in the sky.",
+      "An aircraft is flying high in the blue cloudy sky."
+    ]
+  },
+  {
+    "parquet_row": 1635,
+    "file_name": "COCO_val2014_000000018737.jpg",
+    "id": 185908,
+    "captions": [
+      "A motorcycle parked near a fence by a beach.",
+      "a motorcycle parked on the road in a desert",
+      "A motorcycle is sitting next to a beach.",
+      "a parked red motorcycle a fence and some trees",
+      "A motor bike is parked next to a sandy area. "
+    ]
+  },
+  {
+    "parquet_row": 1482,
+    "file_name": "COCO_val2014_000000435003.jpg",
+    "id": 163640,
+    "captions": [
+      "A laptop computer sitting on a desk next to a desktop monitor.",
+      "a computer desk with multiple computers and screens\n",
+      "A desk with two computer monitors and a laptop.",
+      "A computer desk that has three monitors on top of it.",
+      "A computer workstation with a laptop and two additional monitors."
+    ]
+  },
+  {
+    "parquet_row": 898,
+    "file_name": "COCO_val2014_000000553588.jpg",
+    "id": 97468,
+    "captions": [
+      "A tall building with a lot of windows and a clock. ",
+      "An image of a sky scraper building in the city",
+      "A large building stands in front of a blue sky.",
+      "A gray tiered building features hundreds of windows and a clock high up near the top.",
+      "Looking up at a building with a large face clock near the top."
+    ]
+  },
+  {
+    "parquet_row": 566,
+    "file_name": "COCO_val2014_000000533039.jpg",
+    "id": 58650,
+    "captions": [
+      "A park bench has been crushed by something",
+      "One bench next to a damaged and bent bench in the park.",
+      "A set of grayish green metal park benches, one of which is damaged.",
+      "A bent up park bench is sitting beside a good bench with a river and seagull behind.",
+      "One of the park benches along the water is crushed in."
+    ]
+  },
+  {
+    "parquet_row": 2087,
+    "file_name": "COCO_val2014_000000103462.jpg",
+    "id": 241584,
+    "captions": [
+      "Black and white photograph of a woman using a sewing machine.",
+      "A woman sitting at a sewing machine cutting fabric.",
+      "A woman sitting in front of a sewing machine cutting fabric.",
+      "The older woman with the glasses is sewing the material. ",
+      "A black and white picture of an elderly woman sitting at a sewing machine."
+    ]
+  },
+  {
+    "parquet_row": 2021,
+    "file_name": "COCO_val2014_000000497674.jpg",
+    "id": 226753,
+    "captions": [
+      "An older person sitting on a wooden bench.",
+      "A man and a dog sit in the park.",
+      "A man sitting on a park bench reading while a dog lays on the ground in front of him.",
+      "A man reading a book in the park",
+      "Elderly man with dog enjoying quiet time on park bench reading."
+    ]
+  },
+  {
+    "parquet_row": 372,
+    "file_name": "COCO_val2014_000000043771.jpg",
+    "id": 37817,
+    "captions": [
+      "A bathroom containing a toilet and a sink.",
+      "a bathroom with white tile a sink and a toilet ",
+      "A bathroom with a sink and a toilet",
+      "A dirty bathroom with a sink and toilet.",
+      "a small dirty bathroom with a simple sink "
+    ]
+  },
+  {
+    "parquet_row": 3095,
+    "file_name": "COCO_val2014_000000313093.jpg",
+    "id": 381990,
+    "captions": [
+      "A happy motor cyclist in leathers on a sunny day",
+      "Man wearing a helmet and black and orange jacket on motorcycle. ",
+      "A man in a black and red jacket on a bike",
+      "A close up of a man sitting on a motorcycle.",
+      "a man in a red and black leather jacket on a motorcycle"
+    ]
+  },
+  {
+    "parquet_row": 192,
+    "file_name": "COCO_val2014_000000576981.jpg",
+    "id": 17755,
+    "captions": [
+      "Oranges in a basket, a pillow and a bottle of liquor.",
+      "Oranges are in a basket on a table next to a liquor bottle.",
+      "Gilded flowers, tapestry pillows, fresh oranges in a glass bowl, and a bottle of spirits suggest Tuscan decor and home accents.",
+      "Bowl of fruit and a bottle of liqour next to gold pillow and ornamental flowers.",
+      "A bowl of oranges near a pillow and golden decorations."
+    ]
+  },
+  {
+    "parquet_row": 449,
+    "file_name": "COCO_val2014_000000309071.jpg",
+    "id": 45551,
+    "captions": [
+      "A man bending down next to a bicycle.",
+      "A man cleaning the parts of his bicycle.",
+      "A man checks his bicycle for damage before riding it.",
+      "An elderly man tending to his bicycle repairs.",
+      "A man checking his bicycle petal wearing flip flops."
+    ]
+  },
+  {
+    "parquet_row": 626,
+    "file_name": "COCO_val2014_000000124210.jpg",
+    "id": 65912,
+    "captions": [
+      "A cooler and fishing gear on a fishing pier.",
+      "A bench on a boardwalk with a tackle box and cooler behind it",
+      "A cooler and tackle box sitting behind a bench.",
+      "A green park bench with luggage sitting next to it.",
+      "A board walk with a plastic bench and an amount of fishing gear."
+    ]
+  },
+  {
+    "parquet_row": 2570,
+    "file_name": "COCO_val2014_000000436141.jpg",
+    "id": 312896,
+    "captions": [
+      "The bathroom is clean and ready to be used. ",
+      "a small bathroom with a sink and a toilet.",
+      "A toilet, sink and mirror in the bathroom",
+      "Doorway view into bathroom with a sink and toilet.",
+      "A white toilet sitting next to a sink."
+    ]
+  },
+  {
+    "parquet_row": 655,
+    "file_name": "COCO_val2014_000000152771.jpg",
+    "id": 69388,
+    "captions": [
+      "A bike in the middle of an empty parking lot next to trees",
+      "An empty parking lot features green trees and a single white bicycle.",
+      "A bicycle parked in an empty parking lot by itself",
+      "A lone bicycle parked in a parking lot with cars parked on a street.",
+      "A bicycle stands in the middle of an empty parking lot."
+    ]
+  },
+  {
+    "parquet_row": 2787,
+    "file_name": "COCO_val2014_000000364521.jpg",
+    "id": 342214,
+    "captions": [
+      "A red helmet is on a yellow toilet in the dirt.",
+      "A yellow toilet with a red helmet on top of it.",
+      "A yellow toilet with a red helmet above it.",
+      "A toilet sitting in an outdoor area with a helmet resting on top of it.",
+      "An old toilet sits in dirt with a helmet on top."
+    ]
+  },
+  {
+    "parquet_row": 1729,
+    "file_name": "COCO_val2014_000000134010.jpg",
+    "id": 199164,
+    "captions": [
+      "A passenger train traveling through rural mountain countryside.",
+      "A red train is coming down the tracks",
+      "A train is going down the train tracks.",
+      "A view out of a train window as it goes down the tracks.",
+      "A red train on railroad tracks as seen from one of the windows"
+    ]
+  },
+  {
+    "parquet_row": 2442,
+    "file_name": "COCO_val2014_000000065124.jpg",
+    "id": 293519,
+    "captions": [
+      "a messy bathroom with a toilet and toilet paper",
+      "a messy bathroom in a fast food restaurant ",
+      "a messy bathroom with toilet paper scattered everywhere",
+      "bathroom area in with toilet paper all over the place",
+      "A dirty McDonalds bathroom with a squat toilet."
+    ]
+  },
+  {
+    "parquet_row": 260,
+    "file_name": "COCO_val2014_000000079920.jpg",
+    "id": 24537,
+    "captions": [
+      "A living room with a large tv and pictures all around.",
+      "A flat screen TV sitting next to a fireplace in a living room.",
+      "A large scree TV sits in the corner of a family room.",
+      "A television playing in the corner of a living room beside a fireplace arranged with family photos and paintings.",
+      "a large television set next to stone fireplace in a living room"
+    ]
+  },
+  {
+    "parquet_row": 1576,
+    "file_name": "COCO_val2014_000000575946.jpg",
+    "id": 172532,
+    "captions": [
+      "Small white toilet with spare rolls of toilet paper beside it. ",
+      "A toilet in a bathroom with some cleaning supplies on and around it. ",
+      "A birds eye view of a clean toilet with the lid up.",
+      "A white toilet inside of a small bathroom.",
+      "A small white toilet sitting in a small bathroom."
+    ]
+  },
+  {
+    "parquet_row": 1563,
+    "file_name": "COCO_val2014_000000406555.jpg",
+    "id": 171719,
+    "captions": [
+      "a person sitting down in front of a couch",
+      "This is a black and white photograph of a pensive young man.",
+      "A man sitting on the floor next to a bed with a guitar on it.",
+      "Black and white image of a young man sitting on a floor next to a guitar lying on a bed.",
+      "A man in a sits with a shaft of light falling across his face."
+    ]
+  },
+  {
+    "parquet_row": 2440,
+    "file_name": "COCO_val2014_000000124707.jpg",
+    "id": 293352,
+    "captions": [
+      "A kitchen area with a table, dishwasher and stove.",
+      "A large dim kitchen with light coming in from a window.",
+      "An empty and bright kitchen, sunlight streaming in.",
+      "Table sits in the center of the kitchen under a chandler.",
+      "A sink and a dining table in a kitchen."
+    ]
+  },
+  {
+    "parquet_row": 1917,
+    "file_name": "COCO_val2014_000000397375.jpg",
+    "id": 220266,
+    "captions": [
+      "A dog sitting in the passenger seat of a car.",
+      "A dog pokes his head up in the window of a white car.",
+      "A dog looking out a window of a car.",
+      "A dog sitting in the passenger seat of a car. ",
+      "A dog peeking out of a car's window."
+    ]
+  },
+  {
+    "parquet_row": 2167,
+    "file_name": "COCO_val2014_000000398067.jpg",
+    "id": 261807,
+    "captions": [
+      "a bathroom with a toilet, tub and window",
+      "Doorway view of bathroom with a tub, sink and window.",
+      "This bathroom has a toilet, tissue roll, bathtub, and two towel racks.",
+      "A white toilet sitting under a window in a bathroom.",
+      "a bath room with a toilet a window and a bath tub"
+    ]
+  },
+  {
+    "parquet_row": 1029,
+    "file_name": "COCO_val2014_000000378163.jpg",
+    "id": 109010,
+    "captions": [
+      "The grinch riding a motorcycle with a small dog with antlers.",
+      "A man on a motorcycle with a green painted face",
+      "A man and dog on a motorcycle in Christmas costumes.",
+      "A man painted green wearing a Santa Claus costume and his dog ride a motorcycle.",
+      "A person with a painted face is riding a motorcycle"
+    ]
+  },
+  {
+    "parquet_row": 2266,
+    "file_name": "COCO_val2014_000000435533.jpg",
+    "id": 274339,
+    "captions": [
+      "A bathroom toilet with yellow liquid inside and a dirty tub.",
+      "A white toilet with urine inside of it and smudges of shit.",
+      "A dirty bathroom with bath tub and a toilet basin",
+      "A bathroom with a table, toilet and tub.",
+      "an image of a bathroom scene with toilet and tub"
+    ]
+  },
+  {
+    "parquet_row": 47,
+    "file_name": "COCO_val2014_000000208408.jpg",
+    "id": 1828,
+    "captions": [
+      "A person walking in the rain on the sidewalk. ",
+      "A person walking through the rain with an umbrella.",
+      "A person walking in the rain while holding an umbrella.",
+      "A man walks down the strip as it rains.",
+      "A European street scene with a person and vehicles."
+    ]
+  },
+  {
+    "parquet_row": 2786,
+    "file_name": "COCO_val2014_000000241350.jpg",
+    "id": 342188,
+    "captions": [
+      "A ten speed bike is next to a wooden desk.",
+      "A fish eye view of a bicycle and a wooden desk",
+      "Fisheye photograph of a room with a bicycle and desk.",
+      "A bicycle is parked next to a small desk.",
+      "A dorm room with posters on the wall, a desk, and a bike."
+    ]
+  },
+  {
+    "parquet_row": 2952,
+    "file_name": "COCO_val2014_000000102331.jpg",
+    "id": 363409,
+    "captions": [
+      "A person on a motorcycle in the dirt doing tricks. ",
+      "A boy on a motocross motorcycle flying through the air.",
+      "Kid jumps a hill while riding on dirt bike",
+      "A professional photograph of a motorcycle rider in the air.",
+      "A boy is jumping in the air on his dirt bike."
+    ]
+  },
+  {
+    "parquet_row": 469,
+    "file_name": "COCO_val2014_000000447787.jpg",
+    "id": 46656,
+    "captions": [
+      "A lady holding up a pot roast while posing for a photo.",
+      "A woman holding a pan of various vegetables.",
+      "a person posing for a photo holding a container of food",
+      "A woman holding oven mits is holding a dish of meat and vegetables.",
+      "A woman holds a dish with food in it."
+    ]
+  },
+  {
+    "parquet_row": 2792,
+    "file_name": "COCO_val2014_000000382191.jpg",
+    "id": 342608,
+    "captions": [
+      "A bathroom area with lights, standup shower and trashcan.",
+      "A bathroom scene with focus on the shower.",
+      "A shower with a hard curtain in a clean bathroom.",
+      "A bathroom with a shower and a missing toilet. ",
+      "A shower stall in a bathroom but missing the sink"
+    ]
+  },
+  {
+    "parquet_row": 2199,
+    "file_name": "COCO_val2014_000000190951.jpg",
+    "id": 265603,
+    "captions": [
+      "People holding umbrellas with a blue light in back.",
+      "People in the dark watching something on a screen using umbrellas.",
+      "A man is holding an umbrella while standing close to other people.",
+      "A person is standing while holding an umbrella.",
+      "This is an image of a man with an umbrella."
+    ]
+  },
+  {
+    "parquet_row": 3075,
+    "file_name": "COCO_val2014_000000016523.jpg",
+    "id": 377765,
+    "captions": [
+      "Doorway view into a bathroom with a sink, toilet and mirror.",
+      "A mall bathroom with vanity, mirror and toilet.",
+      "a bath room with a toilet a mirror and a sink",
+      "a small bathroom with a toilet sink and mirror",
+      "a really fancy bathroom that is totally clean"
+    ]
+  },
+  {
+    "parquet_row": 1092,
+    "file_name": "COCO_val2014_000000469719.jpg",
+    "id": 116699,
+    "captions": [
+      "A skier in the midst of a jump",
+      "The person is skiing down the hill fast.",
+      "A skier takes off down a snowy hill.",
+      "A man riding skis down the side of a snow covered ski slope.",
+      "A man leans forward on skis while jumping on a mountain."
+    ]
+  },
+  {
+    "parquet_row": 2625,
+    "file_name": "COCO_val2014_000000193424.jpg",
+    "id": 319129,
+    "captions": [
+      "A view of a traffic street filled with cars and motorcycles. ",
+      "A man riding a motorcycle sitting in front of a truck.",
+      "Two people riding one motorcycle in traffic with a bus.",
+      "A road with cars on it seen out of a front car window",
+      "The street is congested with cars, motorcycles and buses."
+    ]
+  },
+  {
+    "parquet_row": 1202,
+    "file_name": "COCO_val2014_000000540694.jpg",
+    "id": 128559,
+    "captions": [
+      "A giraffe standing in a lot filled with cars.",
+      "A giraffe curiously looking in to a minivan at a wildlife park",
+      "A giraffe lowers his head to look in the window of a minivan",
+      "A large giraffe standing in the middle of traffic.",
+      "The giraffe is walking by the vehicles that are parked."
+    ]
+  },
+  {
+    "parquet_row": 1780,
+    "file_name": "COCO_val2014_000000194013.jpg",
+    "id": 202563,
+    "captions": [
+      "A man working on an intricate task while on a canoe in an everglade.",
+      "A person is riding a boat through grassy water.",
+      "A canoe is sitting in a swamp surrounded by greens.",
+      "A man in a canoe, unhooks a fish.",
+      "A man floating in a small boat on a river."
+    ]
+  },
+  {
+    "parquet_row": 647,
+    "file_name": "COCO_val2014_000000577212.jpg",
+    "id": 68923,
+    "captions": [
+      "A kitchen area is being built that contains a deep sink, a dishwasher, and cabinets. ",
+      "A kitchen sink with two faucets in a large kitchen.",
+      "Large stainless steel cabinet sink in a large room with a beige tile floor.",
+      "A kitchen island in the middle of a kitchen being remodeled",
+      "A kitchen sink in a house that is under construction."
+    ]
+  },
+  {
+    "parquet_row": 1858,
+    "file_name": "COCO_val2014_000000293324.jpg",
+    "id": 213884,
+    "captions": [
+      "A group of large passenger jets parked in front of an airport.",
+      "Three Finnair planes are parked at the gates on this side of the terminal.",
+      "Several commercial planes sit on a runway next to an airport.",
+      "Multiple commercial passenger airplanes at their gate at an airport.",
+      "A group of planes near control tower in an airport."
+    ]
+  },
+  {
+    "parquet_row": 13,
+    "file_name": "COCO_val2014_000000162113.jpg",
+    "id": 464,
+    "captions": [
+      "A gas stove next to a stainless steel kitchen sink and countertop.",
+      "A kitchen stove, sink, and counter with stuff on it.",
+      "A kitchen with a stove, sink, and drying area. ",
+      "This is a kitchen with dishes and a silver sink.",
+      "A kitchen with a stove, sick, and dishes"
+    ]
+  },
+  {
+    "parquet_row": 2957,
+    "file_name": "COCO_val2014_000000487631.jpg",
+    "id": 363872,
+    "captions": [
+      "Photo taken from inside a car showing lamb in the street.",
+      "A herd of white sheep walking down a street.",
+      "A herd of white sheep trail a car with a blue interior.",
+      "A lot of animals that are out in the road.",
+      "Sheep herd on road with dashboard photo and trees in background"
+    ]
+  },
+  {
+    "parquet_row": 2947,
+    "file_name": "COCO_val2014_000000505447.jpg",
+    "id": 362680,
+    "captions": [
+      "A plate that is flying in the air during the day.",
+      "A white airplane that is flying in the sky.",
+      "A photograph of an air plane about to land.",
+      "Jet, with it's landing gears out, flying in the sky",
+      "The plain has already taken off and in flight."
+    ]
+  },
+  {
+    "parquet_row": 1078,
+    "file_name": "COCO_val2014_000000319285.jpg",
+    "id": 115348,
+    "captions": [
+      "A bathroom with a bathtub sitting next to a toilet.",
+      "A bathtub with a tile wall behind it and blue paint",
+      "A bathtub and shower with ceramic tiles on the walls.",
+      "A bathroom shower has the curtain pulled back to reveal tan tiles.",
+      "A shower with a tan tiled wall and white caulk."
+    ]
+  },
+  {
+    "parquet_row": 2050,
+    "file_name": "COCO_val2014_000000237777.jpg",
+    "id": 231820,
+    "captions": [
+      "Two elephants standing next to each other in a jungle forest. ",
+      "Two elephants playing in the water and mud.",
+      "Two elephants are walking through the mud in a clearing.",
+      "Two elephants getting a drink from muddy water.",
+      "Two brown elephants walking through mud in a jungle. "
+    ]
+  },
+  {
+    "parquet_row": 731,
+    "file_name": "COCO_val2014_000000409500.jpg",
+    "id": 76597,
+    "captions": [
+      "A bathroom with the toilet tank high up on the wall.  ",
+      "A restroom showing only the toilet, toilet paper and the seat covers. ",
+      "A bathroom with  an old fashioned toilet with wooden walls.",
+      "The bathroom is very dark, the chain to flush the toilet is on the wall.",
+      "an image of a poorly lit old bathroom"
+    ]
+  },
+  {
+    "parquet_row": 2079,
+    "file_name": "COCO_val2014_000000574825.jpg",
+    "id": 239284,
+    "captions": [
+      "Two women in street holding scissors and papers.",
+      "Two young ladies standing in the sun with papers in their hands.",
+      "One woman with face makeup holds scissors, the other woman smiles. ",
+      "A girl in face paint holding scissors stands next to a smiling girl on the street.",
+      "two girls wearing black shirts standing in front of a building\n"
+    ]
+  },
+  {
+    "parquet_row": 435,
+    "file_name": "COCO_val2014_000000184531.jpg",
+    "id": 44115,
+    "captions": [
+      "A custom motorcycle sits in a car show",
+      "Motor vehicles that are unique being parked in a field with people watching.",
+      "a big motorcycle sitting next to a line of cars",
+      "A cruising motorcycle parked on grass next to old-fashioned vintage trucks.",
+      "The antique motorcycle is parked beside a truck."
+    ]
+  },
+  {
+    "parquet_row": 2561,
+    "file_name": "COCO_val2014_000000186036.jpg",
+    "id": 311676,
+    "captions": [
+      "a person on the back of a parked truck",
+      "Two men working in the back of a pickup truck.",
+      "Two men loading something into the rear of a pick up truck.",
+      "Two men are loading things from the bed of a pickup truck.",
+      "Two men loading up the back of a truck"
+    ]
+  },
+  {
+    "parquet_row": 1222,
+    "file_name": "COCO_val2014_000000433504.jpg",
+    "id": 130950,
+    "captions": [
+      "The view of a room with several different utensils displayed on shelves.",
+      "A kitchen scene taken from a hallway looking at the table.",
+      "The wall has a couple of shelves on it.",
+      "A black and white photo of a room in a house.",
+      "We are looking through a door at a will with shelves."
+    ]
+  },
+  {
+    "parquet_row": 2617,
+    "file_name": "COCO_val2014_000000281353.jpg",
+    "id": 318435,
+    "captions": [
+      "A bathroom with a toilet sitting next to a tub.",
+      "An open bathroom door with a toilet and shower tub.",
+      "A door open into a tiled bathroom with a shower and toilet",
+      "A toilet and shower curtain in a bathroom",
+      "A small bathroom is shown from a door."
+    ]
+  },
+  {
+    "parquet_row": 2494,
+    "file_name": "COCO_val2014_000000276151.jpg",
+    "id": 301748,
+    "captions": [
+      "Young guy in mid motion of catching a frisbee.",
+      "A young man in green shirt catching a white frisbee.",
+      "a male wearing a green shirt is playing with a white frisbee",
+      "A person jumping in the air catching a Frisbee.",
+      "a teenager jumping to catch a frisbee in a field."
+    ]
+  },
+  {
+    "parquet_row": 1531,
+    "file_name": "COCO_val2014_000000415843.jpg",
+    "id": 169047,
+    "captions": [
+      "A row of three wall mounted urinals in a bathroom.",
+      "Blurry photograph of a modern public restroom with urinals",
+      "Three urinals with modern wavy dividers between them.",
+      "A public men's restroom has three urinals. ",
+      "THERE ARE THREE URINALS IN THE BATHROOM STALL"
+    ]
+  },
+  {
+    "parquet_row": 661,
+    "file_name": "COCO_val2014_000000096946.jpg",
+    "id": 69827,
+    "captions": [
+      "A woman is crossing the street with a bouquet of flowers.",
+      "A black and white picture of a lady with flowers crossing the street.",
+      "Black and white photograph of a person holding a large sheath of flowers",
+      "A person holding a bouquet of flowers crossing a street at a traffic light.",
+      "black and white image of a person crossing a street holding flowers"
+    ]
+  },
+  {
+    "parquet_row": 2209,
+    "file_name": "COCO_val2014_000000249815.jpg",
+    "id": 266774,
+    "captions": [
+      "Racks full of bikes fill an entire street.",
+      "A street filled with lots of parked bicycles.",
+      "A row of numerous bike racks containing bikes for a race.",
+      "Hundreds of unoccupied bicycles are parked in a race like formation.",
+      "A street full of bike racks filled with bicycles."
+    ]
+  },
+  {
+    "parquet_row": 2172,
+    "file_name": "COCO_val2014_000000147027.jpg",
+    "id": 262191,
+    "captions": [
+      "A monkey runs past some giraffe standing by the trees. ",
+      "A herd of giraffe standing next to a small monkey.",
+      "a monkey runs away from a herd of giraffes",
+      "Several giraffe and a monkey in a plain.",
+      "The giraffes are grouped together on the desert plane. "
+    ]
+  },
+  {
+    "parquet_row": 2,
+    "file_name": "COCO_val2014_000000322141.jpg",
+    "id": 49,
+    "captions": [
+      "A room with blue walls and a white sink and door.",
+      "Blue and white color scheme in a small bathroom.",
+      "This is a blue and white bathroom with a wall sink and a lifesaver on the wall.",
+      "A blue boat themed bathroom with a life preserver on the wall",
+      "A bathroom with walls that are painted baby blue."
+    ]
+  },
+  {
+    "parquet_row": 2453,
+    "file_name": "COCO_val2014_000000348087.jpg",
+    "id": 295498,
+    "captions": [
+      "A black and white clock on a street with people walking by.",
+      "A clock on a pedestal in a parking lot with people walking with bags.",
+      "two people walking toward a large clock with roman numeral ",
+      "A very big pretty clock on a pole near the street.",
+      "A black clock with Roman numerals on a street."
+    ]
+  },
+  {
+    "parquet_row": 1327,
+    "file_name": "COCO_val2014_000000343708.jpg",
+    "id": 146505,
+    "captions": [
+      "A parking lot outside of an extremely large building.",
+      "A cherry picker with its arm extended up in front of a colorful building in a parking lot.",
+      "A glass building at night with cars parked in front of it.",
+      "An evening shot outside some sort of arena with many parked vehicles. ",
+      "A cat is riding in a lift bucket while parked in a parking lot."
+    ]
+  },
+  {
+    "parquet_row": 2001,
+    "file_name": "COCO_val2014_000000251343.jpg",
+    "id": 224890,
+    "captions": [
+      "A kitchen with a black stove top oven and white cabinets.",
+      "A kitchen containing a microwave, oven and sink.",
+      "A dark kitchen with many cabinets with a small light on above the stove.",
+      "A kitchen is shown with things on the counters.",
+      "A kitchen with black counter tops and white cupboards and draws. "
+    ]
+  },
+  {
+    "parquet_row": 79,
+    "file_name": "COCO_val2014_000000061259.jpg",
+    "id": 5008,
+    "captions": [
+      "an airport with one plane flying away and the other sitting on the runway",
+      "jumbo jet sits on the tarmac while another takes off",
+      "A Virgin Australia airline on the tarmac. ",
+      "Virgin sponsored airplane parked with a plane leaving in the background.",
+      "One airplane is taking off from an airport while others are parked."
+    ]
+  },
+  {
+    "parquet_row": 458,
+    "file_name": "COCO_val2014_000000276284.jpg",
+    "id": 46193,
+    "captions": [
+      "A motorcycle is parked in a parking lot.",
+      "A lone motorcycle parked in parking space at night.",
+      "a motorcycle in a parking lot with a sky background",
+      "A motorcycle in a parking lot at night.",
+      "A lone motorcycle is parked in the lighted parking lot."
+    ]
+  },
+  {
+    "parquet_row": 1486,
+    "file_name": "COCO_val2014_000000091353.jpg",
+    "id": 164158,
+    "captions": [
+      "A chef is in a restaurant making sushi.",
+      "A chef prepares sushi on a counter top. ",
+      "A chef preparing food in a professional kitchen.",
+      "A sushi chef prepares dishes at a restaurant.",
+      "A chef preparing sushi in a kitchen area"
+    ]
+  },
+  {
+    "parquet_row": 1259,
+    "file_name": "COCO_val2014_000000507249.jpg",
+    "id": 134994,
+    "captions": [
+      "Two bikes parked next to each other on a bike rack.",
+      "A white and a black bicycle parked in a concrete bicycle parking station, next to a grass yard area.",
+      "A man and woman's bike parked in a bike rack.",
+      "Two bicycles parked in a bike rack near the grass.",
+      "A couple of bikes that are on the street."
+    ]
+  },
+  {
+    "parquet_row": 980,
+    "file_name": "COCO_val2014_000000560367.jpg",
+    "id": 104017,
+    "captions": [
+      "A white toilet sitting next to a toilet paper roller in a bathroom.",
+      "A childs potty next to a toilet bowl in a bathroom",
+      "A small baby potty sits next to a regular sized toilet.",
+      "A white bathroom with a toilet bowl below a frame.",
+      "A bathroom is shown with an adult toilet beside a child's toilet."
+    ]
+  },
+  {
+    "parquet_row": 237,
+    "file_name": "COCO_val2014_000000056070.jpg",
+    "id": 22252,
+    "captions": [
+      "A motorcycle parked next to a yellow thing and tree.",
+      "A black and orange motorcycle on a sidewalk.",
+      "A shiny motorcycle is parked on a city sidewalk.",
+      "Two motorcycles parked on a bricked sidewalk against a newspaper rack.",
+      "A motorcycle parked next to a yellow object on a sidewalk."
+    ]
+  },
+  {
+    "parquet_row": 986,
+    "file_name": "COCO_val2014_000000041271.jpg",
+    "id": 104482,
+    "captions": [
+      "Two cats eating food from bowls on a black and white checkered tile floor.",
+      "Two cats eating out of separate bowls on the floor",
+      "Two cats facing each other eating dinner from bowls inside.",
+      "Two cats eating from a plate and a bowl on the floor.",
+      "The two cats are eating from their respective bowls."
+    ]
+  },
+  {
+    "parquet_row": 350,
+    "file_name": "COCO_val2014_000000127987.jpg",
+    "id": 35494,
+    "captions": [
+      "A baseball player bobble head next to two computer monitors on a desk.",
+      "A close of a bobble head doll with a computer in the background.",
+      "A bobble head is shown next to computer screens.",
+      "A bobble head baseball figurine on a desk. ",
+      "A desk with two computer screens and a Cecil Cooper bobble head."
+    ]
+  },
+  {
+    "parquet_row": 2997,
+    "file_name": "COCO_val2014_000000305101.jpg",
+    "id": 370072,
+    "captions": [
+      "a railroad crossing and some cars and trees",
+      "Cars stopped at the traffic light while cross traffic moves along.",
+      "A person in a cream colored car waiting at a stop light",
+      "A car is stopped at a railroad crossing",
+      "The back side of a car that is stopped at a red light."
+    ]
+  },
+  {
+    "parquet_row": 1990,
+    "file_name": "COCO_val2014_000000151807.jpg",
+    "id": 223982,
+    "captions": [
+      "A parked motorcycle in front of a small store.",
+      "A red and black motorcycle sits on a corner near a small store.",
+      "There is a motorcycle parked outside of a store.",
+      "A motorcycle parked at the curb of a shoe store",
+      "A street with a motorcycle parked in front of a store that has a kayak rack on the side."
+    ]
+  }
+]

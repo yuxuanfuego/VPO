@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Outputs, logs, and local caches
+outputs/
+logs/
+tmp/
+*.log
+*.jsonl
+*.pt
+*.pth
+*.safetensors
+
+# Large datasets & checkpoints (keep lightweight manifests/synonyms tracked)
+data/coco/
+data/benchmarks/
+data/nltk_data/
+data/coco_gt_seg.json
+third_party/
+checkpoints/
+models/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
