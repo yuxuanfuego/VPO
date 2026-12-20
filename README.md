@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/fig1_teaser.png" width="520" alt="VPO Teaser: Early-unmasked words in LLaDA-V-8B">
+  <img src="./assets/fig1_teaser.png" width="600" alt="VPO Teaser: Confidence Order (Base) vs. Visual-PMI Order (VPO) on real MSCOCO waterfront scene">
 </p>
 
 > 💡 **TL;DR**: Standard confidence-ordered unmasking in Diffusion MLLMs (`LLaDA-V`, `Dream-VL`, `MMaDA`) falls into a **Confidence Trap** — locking high-probability syntactic boilerplate (*"the"*, *"image"*, *"a"*, *"captures"*, *"well-organized"*) first while deferring visual objects until language priors dominate ($15\times$–$23\times$ late hallucination surge).

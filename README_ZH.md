@@ -23,7 +23,7 @@
 ---
 
 <p align="center">
-  <img src="./assets/fig1_teaser.png" width="520" alt="VPO 动机示意图：LLaDA-V-8B 前 3 步早期揭开词频对比">
+  <img src="./assets/fig1_teaser.png" width="600" alt="VPO 动机示意图：真实 MSCOCO 滨水场景中 Confidence Order (Base) 与 Visual-PMI Order (VPO) 对比">
 </p>
 
 > 💡 **一句话总结（TL;DR）**：扩散多模态大模型（`LLaDA-V`、`Dream-VL`、`MMaDA`）默认使用的**置信度优先揭开（Confidence Ordering）**存在系统性的 **置信度陷阱（Confidence Trap）**——模型会抢先把高概率的语法空话与套话模板（如 *"the"*、*"image"*、*"a"*、*"captures"*、*"well-organized"*）锁死在画布上，导致后段被掩码的物体槽位沦为语言先验补全，引发高达 **$15\times$–$23\times$** 的视觉幻觉激增。
