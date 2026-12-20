@@ -23,19 +23,19 @@
 ---
 
 <p align="center">
-  <img src="./assets/fig1_teaser.png" width="600" alt="VPO 动机示意图：真实 MSCOCO 滨水场景中 Confidence Order (Base) 与 Visual-PMI Order (VPO) 对比">
+  <img src="./assets/fig1_teaser.png?v=2" width="600" alt="VPO 动机示意图：真实 MSCOCO 滨水场景中 Confidence Order (Base) 与 Visual-PMI Order (VPO) 对比">
 </p>
 
-> 💡 **一句话总结（TL;DR）**：扩散多模态大模型（`LLaDA-V`、`Dream-VL`、`MMaDA`）默认使用的**置信度优先揭开（Confidence Ordering）**存在系统性的 **置信度陷阱（Confidence Trap）**——模型会抢先把高概率的语法空话与套话模板（如 *"the"*、*"image"*、*"a"*、*"captures"*、*"well-organized"*）锁死在画布上，导致后段被掩码的物体槽位沦为语言先验补全，引发高达 **$15\times$–$23\times$** 的视觉幻觉激增。
+> 💡 **一句话总结（TL;DR）**：扩散多模态大模型（`LLaDA-V`、`Dream-VL`、`MMaDA`）默认使用的**置信度优先揭开（Confidence Ordering）**存在系统性的 **置信度陷阱（Confidence Trap）**——模型会抢先把高概率的语法空话与套话模板（如 *"the"*、*"image"*、*"a"*、*"captures"*、*"well-organized"*）锁死在画布上，导致后段被掩码的物体槽位沦为语言先验补全，引发高达 **15×–23×** 的视觉幻觉激增。
 > **Visual-PMI Ordering (VPO)** 完全不篡改任何位置的局部 argmax 预测（**0% Token 翻转**），仅通过极轻量的 **去图（drop-image）空分支**（仅增加 `6.1%` 未缓存 FLOPs）计算词级视觉互信息（Visual-PMI），将视觉实体的揭开顺序提前——先锚定真实物体、再填充连接语法，并可与 `VRCD` 正交叠加，在准确率、流畅度（PPL）与双开源 VLM-as-a-Judge 盲评中全面领先。
 
 ---
 
 ## ✨ 核心亮点
 
-- 🔍 **普适规律：置信度陷阱 & Visual-PMI 剪刀差定律**：横跨三种完全不同的视觉表征架构——连续 SigLIP2（`LLaDA-V-8B`）、移位 Logit Qwen2-ViT（`Dream-VL-7B`）与离散 MAGVIT-v2 VQ（`MMaDA-8B-MixCoT`），随着去噪进度 $\rho \in [0,1]$ 推进，幻觉率飙升 **$15\times$–$23\times$**，而 Visual-PMI $\bar{\Delta}$ 单调衰减。仅靠“揭开步数 $\rho$”检测幻觉即可达到 **0.740–0.836 AUROC**，超越局部熵与置信度 **+0.128 至 +0.239**。
+- 🔍 **普适规律：置信度陷阱 & Visual-PMI 剪刀差定律**：横跨三种完全不同的视觉表征架构——连续 SigLIP2（`LLaDA-V-8B`）、移位 Logit Qwen2-ViT（`Dream-VL-7B`）与离散 MAGVIT-v2 VQ（`MMaDA-8B-MixCoT`），随着去噪进度 $\rho \in [0,1]$ 推进，幻觉率飙升 **15×–23×**，而 Visual-PMI $\bar{\Delta}$ 单调衰减。仅靠“揭开步数 $\rho$”检测幻觉即可达到 **0.740–0.836 AUROC**，超越局部熵与置信度 **+0.128 至 +0.239**。
 - 🧪 **严格因果验证（0% 词表翻转）**：仅调整揭开顺序即可在 `LLaDA-V-8B` 上构建严格单调的四级因果阶梯：**`Anti` (62.52 F1) < `Random` (67.49) < `Base` (70.51) < `VPO` (72.57)**，确证“何时揭开（When）”对视觉接地具有因果支配力。
-- ⚡ **极简高效（零翻转、仅 6.1% FLOPs）**：VPO 保持局部预测 $x_{0,i}^{(t)}$ 纹丝不动（`0% flips`），仅在揭开优先级中引入加权 Visual-PMI：$\ell_i^{(t)} = \log p_\theta(x_{0,i}^{(t)} \mid V,q,y^{(t)}) + \gamma\,\Delta_i^{(t)}$；去图空分支彻底移除视觉 token（序列长度从 `~3,821` 压缩至 `~188`，比掩码图像分支 `VIGOR` 短 **$16\times$**）。
+- ⚡ **极简高效（零翻转、仅 6.1% FLOPs）**：VPO 保持局部预测 $x_{0,i}^{(t)}$ 纹丝不动（`0% flips`），仅在揭开优先级中引入加权 Visual-PMI：$\ell_i^{(t)} = \log p_\theta(x_{0,i}^{(t)} \mid V,q,y^{(t)}) + \gamma\,\Delta_i^{(t)}$；去图空分支彻底移除视觉 token（序列长度从 `~3,821` 压缩至 `~188`，比掩码图像分支 `VIGOR` 短 **16×**）。
 - 🧩 **正交叠加（`VRCD + VPO`）**：VPO 抑制**纵向（跨步）**语言先验漂移，`VRCD` 抑制**横向（同一步内）**空间重复；二者在对数空间直接相加，斩获 **3 基准均值 F1 #1（66.23）**、**Mistral-7B 困惑度 #1（6.27 / 6.01）** 以及 **`Qwen2.5-VL-3B` 与 `Qwen3-VL-4B` 双盲评 #1**。
 - 🧭 **清晰的能力边界**：通过系统的负对照实验，明确刻画了 VPO 的有效区间（KV 缓存/高幻觉下的开放式描述生成，以及多物体关系验证 **`AMBER-Relation` +6.7%**，$p{=}1.1{\times}10^{-23}$）与中性边界（无缓存精确 `LLaDA-V` CHAIR-500、离散 VQ 编码器感知错认及单物体短问 VQA）。
 

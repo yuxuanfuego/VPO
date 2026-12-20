@@ -22,19 +22,19 @@
 ---
 
 <p align="center">
-  <img src="./assets/fig1_teaser.png" width="600" alt="VPO Teaser: Confidence Order (Base) vs. Visual-PMI Order (VPO) on real MSCOCO waterfront scene">
+  <img src="./assets/fig1_teaser.png?v=2" width="600" alt="VPO Teaser: Confidence Order (Base) vs. Visual-PMI Order (VPO) on real MSCOCO waterfront scene">
 </p>
 
-> 💡 **TL;DR**: Standard confidence-ordered unmasking in Diffusion MLLMs (`LLaDA-V`, `Dream-VL`, `MMaDA`) falls into a **Confidence Trap** — locking high-probability syntactic boilerplate (*"the"*, *"image"*, *"a"*, *"captures"*, *"well-organized"*) first while deferring visual objects until language priors dominate ($15\times$–$23\times$ late hallucination surge).
+> 💡 **TL;DR**: Standard confidence-ordered unmasking in Diffusion MLLMs (`LLaDA-V`, `Dream-VL`, `MMaDA`) falls into a **Confidence Trap** — locking high-probability syntactic boilerplate (*"the"*, *"image"*, *"a"*, *"captures"*, *"well-organized"*) first while deferring visual objects until language priors dominate (15×–23× late hallucination surge).
 > **Visual-PMI Ordering (VPO)** leaves every local argmax prediction **100% untouched (0% token flips)** and adjusts *only* unmasking priority via a lightweight **drop-image** contrast (`6.1%` uncached FLOPs) — anchoring visual facts first and composing orthogonally with `VRCD` to lead accuracy, perplexity, and dual blind VLM-as-a-Judge evaluations.
 
 ---
 
 ## ✨ Highlights
 
-- 🔍 **The Confidence Trap & Visual-PMI Scissors Law**: Across three heterogeneous dMLLMs — continuous SigLIP2 (`LLaDA-V-8B`), shifted-logit Qwen2-ViT (`Dream-VL-7B`), and discrete MAGVIT-v2 VQ (`MMaDA-8B-MixCoT`) — hallucination rate surges **$15\times$–$23\times$** over unmasking progress $\rho \in [0,1]$ while Visual-PMI $\bar{\Delta}$ decays monotonically. Unmasking step $\rho$ alone reaches **0.740–0.836 AUROC**, beating local entropy and confidence by **+0.128 to +0.239**.
+- 🔍 **The Confidence Trap & Visual-PMI Scissors Law**: Across three heterogeneous dMLLMs — continuous SigLIP2 (`LLaDA-V-8B`), shifted-logit Qwen2-ViT (`Dream-VL-7B`), and discrete MAGVIT-v2 VQ (`MMaDA-8B-MixCoT`) — hallucination rate surges **15×–23×** over unmasking progress $\rho \in [0,1]$ while Visual-PMI $\bar{\Delta}$ decays monotonically. Unmasking step $\rho$ alone reaches **0.740–0.836 AUROC**, beating local entropy and confidence by **+0.128 to +0.239**.
 - 🧪 **Causal Verification (0% Flips)**: Pure unmasking-order manipulation forms a strict four-level causal ladder on `LLaDA-V-8B`: **`Anti` (62.52 F1) < `Random` (67.49) < `Base` (70.51) < `VPO` (72.57)**, confirming unmasking order causally governs visual grounding.
-- ⚡ **Ultra-Simple & Fast (Zero Token Flips, 6.1% FLOPs)**: VPO keeps local argmax predictions identical (`0% flips`) and scores masked slots by $\ell_i^{(t)} = \log p_\theta(x_{0,i}^{(t)} \mid V,q,y^{(t)}) + \gamma\,\Delta_i^{(t)}$, using a **drop-image** null branch (`~188` vs. `~3,821` tokens — **$16\times$ shorter** than mask-image `VIGOR`).
+- ⚡ **Ultra-Simple & Fast (Zero Token Flips, 6.1% FLOPs)**: VPO keeps local argmax predictions identical (`0% flips`) and scores masked slots by $\ell_i^{(t)} = \log p_\theta(x_{0,i}^{(t)} \mid V,q,y^{(t)}) + \gamma\,\Delta_i^{(t)}$, using a **drop-image** null branch (`~188` vs. `~3,821` tokens — **16× shorter** than mask-image `VIGOR`).
 - 🧩 **Orthogonal Composition (`VRCD + VPO`)**: VPO suppresses *vertical* (cross-step) language-prior drift while `VRCD` suppresses *horizontal* (same-step) spatial repetition — combining cleanly in log-space to rank **#1 on 3-benchmark mean F1 (66.23)**, **#1 on Mistral-7B PPL (6.27 / 6.01)**, and **#1 on both `Qwen2.5-VL-3B` and `Qwen3-VL-4B` blind judges**.
 - 🧭 **Honest Regime Boundaries**: We explicitly map where unmasking order governs grounding (open-ended captioning under caching or high hallucination, multi-object relational verification **+6.7% on AMBER-Relation**, $p{=}1.1{\times}10^{-23}$) and where it stays neutral (exact uncached `LLaDA-V` on CHAIR-500, discrete-VQ perceptual errors on `MMaDA`, single-object VQA).
 
