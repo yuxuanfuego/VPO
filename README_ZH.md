@@ -12,6 +12,7 @@
 
 <p>
   <a href="https://arxiv.org/abs/2612.44766"><img src="https://img.shields.io/badge/arXiv-2612.44766-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="./assets/VPO_2612.44766.pdf"><img src="https://img.shields.io/badge/论文-PDF-DC2626?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Paper PDF"></a>
   <img src="https://img.shields.io/badge/任务-免训练%20dMLLM%20解码-2563EB?style=flat-square" alt="Task">
   <img src="https://img.shields.io/badge/Token%20翻转率-0%25%20零篡改-16A34A?style=flat-square" alt="Zero Flips">
   <img src="https://img.shields.io/badge/空分支开销-仅%206.1%25%20FLOPs-7C3AED?style=flat-square" alt="FLOPs">
@@ -210,7 +211,7 @@ VPO/
 │   └── analyze_mechanism_shift.py      # 同图同物体配对 Wilcoxon 提前揭开机理检验
 ├── scripts/                            # 🐚 一键复现 Shell 脚本
 ├── data/                               # 📋 固定种子 CHAIR-200/500 清单与同义词表
-└── assets/                             # 🖼️ 论文高清动机图、框架图、剪刀差与帕累托图
+└── assets/                             # 🖼️ 论文 PDF（VPO_2612.44766.pdf）与高清动机图、框架图、剪刀差及帕累托图
 ```
 
 ---
