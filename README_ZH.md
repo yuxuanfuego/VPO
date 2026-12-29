@@ -2,8 +2,8 @@
 
 # 🎯 Visual-PMI Ordering (VPO)
 
-### *扩散多模态大语言模型中的置信度陷阱：揭开顺序决定视觉幻觉*
-*The Confidence Trap in Diffusion MLLMs: Unmasking Order Governs Visual Hallucination*
+### *扩散多模态大语言模型中的置信度陷阱：揭开顺序如何塑造视觉幻觉*
+*The Confidence Trap in Diffusion MLLMs: How Unmasking Order Shapes Visual Hallucination*
 
 <p>
   <a href="./README.md"><b>🇬🇧 English</b></a> &nbsp;|&nbsp;
@@ -11,6 +11,7 @@
 </p>
 
 <p>
+  <a href="https://arxiv.org/abs/2612.44766"><img src="https://img.shields.io/badge/arXiv-2612.44766-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
   <img src="https://img.shields.io/badge/任务-免训练%20dMLLM%20解码-2563EB?style=flat-square" alt="Task">
   <img src="https://img.shields.io/badge/Token%20翻转率-0%25%20零篡改-16A34A?style=flat-square" alt="Zero Flips">
   <img src="https://img.shields.io/badge/空分支开销-仅%206.1%25%20FLOPs-7C3AED?style=flat-square" alt="FLOPs">
@@ -44,7 +45,7 @@
 ## 🧠 方法框架
 
 <p align="center">
-  <img src="./assets/fig3_framework.png" width="96%" alt="VPO 四阶段运行框架图">
+  <img src="./assets/fig3_framework.png?v=2" width="96%" alt="VPO 框架总览：非对称双分支前向与解耦 What/When 及 VRCD 重排序">
 </p>
 
 在每个去噪步 $t$，VPO 严格解耦 **预测什么词（WHAT）** 与 **何时揭开（WHEN）**：
@@ -216,13 +217,15 @@ VPO/
 
 ## 📝 引用（Citation）
 
-如果本工作或代码对您的研究有所帮助，欢迎引用：
+如果您发现 VPO 对您的研究有所帮助，欢迎引用我们的论文：
 
 ```bibtex
-@misc{vpo2026confidence,
-  title        = {The Confidence Trap in Diffusion MLLMs: Unmasking Order Governs Visual Hallucination},
-  year         = {2026},
-  howpublished = {\url{https://github.com/yuxuanfuego/VPO}}
+@article{fu2026vpo,
+  title   = {The Confidence Trap in Diffusion MLLMs: How Unmasking Order Shapes Visual Hallucination},
+  author  = {Fu, Yuxuan and Wang, Ruiqing and Tan, Xiaoyu and Hao, Teqi and Shi, Shaojie and Qiu, Xihe},
+  journal = {arXiv preprint arXiv:2612.44766},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.44766}
 }
 ```
 

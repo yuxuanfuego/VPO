@@ -2,7 +2,7 @@
 
 # 🎯 Visual-PMI Ordering (VPO)
 
-### *The Confidence Trap in Diffusion MLLMs: Unmasking Order Governs Visual Hallucination*
+### *The Confidence Trap in Diffusion MLLMs: How Unmasking Order Shapes Visual Hallucination*
 
 <p>
   <a href="./README.md"><b>🇬🇧 English</b></a> &nbsp;|&nbsp;
@@ -10,6 +10,7 @@
 </p>
 
 <p>
+  <a href="https://arxiv.org/abs/2612.44766"><img src="https://img.shields.io/badge/arXiv-2612.44766-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
   <img src="https://img.shields.io/badge/Task-Training--Free%20dMLLM%20Decoding-2563EB?style=flat-square" alt="Task">
   <img src="https://img.shields.io/badge/Token%20Flips-0%25%20Untouched-16A34A?style=flat-square" alt="Zero Flips">
   <img src="https://img.shields.io/badge/Null%20Pass%20Overhead-6.1%25%20FLOPs-7C3AED?style=flat-square" alt="FLOPs">
@@ -43,7 +44,7 @@
 ## 🧠 Method Overview
 
 <p align="center">
-  <img src="./assets/fig3_framework.png" width="96%" alt="VPO Framework Overview">
+  <img src="./assets/fig3_framework.png?v=2" width="96%" alt="VPO Framework Overview: Asymmetric Dual-branch Pass and Decoupled What vs. When & VRCD Re-ranking">
 </p>
 
 At each denoising step $t$, VPO strictly decouples **WHAT** is predicted from **WHEN** it is unmasked:
@@ -215,13 +216,15 @@ VPO/
 
 ## 📝 Citation
 
-If you find this work or codebase useful in your research, please consider citing:
+If you find VPO useful for your research, please cite our paper:
 
 ```bibtex
-@misc{vpo2026confidence,
-  title        = {The Confidence Trap in Diffusion MLLMs: Unmasking Order Governs Visual Hallucination},
-  year         = {2026},
-  howpublished = {\url{https://github.com/yuxuanfuego/VPO}}
+@article{fu2026vpo,
+  title   = {The Confidence Trap in Diffusion MLLMs: How Unmasking Order Shapes Visual Hallucination},
+  author  = {Fu, Yuxuan and Wang, Ruiqing and Tan, Xiaoyu and Hao, Teqi and Shi, Shaojie and Qiu, Xihe},
+  journal = {arXiv preprint arXiv:2612.44766},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.44766}
 }
 ```
 
